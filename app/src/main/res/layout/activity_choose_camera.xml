@@ -1,0 +1,32 @@
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <me.zhanghai.android.fastscroll.FastScrollNestedScrollView
+        android:id="@+id/scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.d4rk.qrcodescanner.plus.ui.components.views.SettingsRadioButton
+                android:id="@+id/button_back_camera"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:text="@string/camera_back" />
+
+            <com.d4rk.qrcodescanner.plus.ui.components.views.SettingsRadioButton
+                android:id="@+id/button_front_camera"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:isDelimiterVisible="false"
+                app:text="@string/front" />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+    </me.zhanghai.android.fastscroll.FastScrollNestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

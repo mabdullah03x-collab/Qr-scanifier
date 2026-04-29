@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="SplashScreenTheme" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">?attr/colorSurface</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="postSplashScreenTheme">@style/MainTheme</item>
+    </style>
+
+    <style name="MainTheme" parent="@style/AppThemeActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:navigationBarColor">?attr/colorSurfaceContainer</item>
+    </style>
+
+    <style name="AppTheme" parent="@style/AppThemeActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="AppThemeActionBar" parent="Theme.Material3.DynamicColors.DayNight">
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="actionBarStyle">@style/actionBarStyle</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+        <item name="dialogCornerRadius">28dp</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.Material3.MaterialAlertDialog</item>
+        <item name="switchPreferenceCompatStyle">@style/switchPreferenceCompatStyle</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.TitleLargeEmphasized</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.BodyLargeEmphasized</item>
+        <item name="toolbarStyle">@style/Widget.App.Toolbar.Clover</item>
+        <item name="materialCardViewStyle">@style/Widget.App.CardView.Clover</item>
+        <item name="materialButtonStyle">@style/Widget.App.Button.Clover</item>
+    </style>
+
+    <style name="FitSystemWindowsTheme" parent="AppThemeActionBar">
+        <item name="android:fitsSystemWindows">true</item>
+    </style>
+
+</resources>

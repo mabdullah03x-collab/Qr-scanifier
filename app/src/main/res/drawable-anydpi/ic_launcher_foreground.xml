@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:width="432dp"
+    android:height="432dp"
+    android:viewportWidth="432"
+    android:viewportHeight="432"
+    tools:ignore="VectorRaster">
+
+    <path
+        android:fillColor="#4285F4"
+        android:pathData="M124.3,170.2v-45.8h45.8v18.3h-27.5v27.5H124.3z" />
+    <path
+        android:fillColor="#F4B400"
+        android:pathData="M124.3,307.7v-45.8h18.3v27.5h27.5v18.3H124.3z" />
+    <path
+        android:fillColor="#0F9D58"
+        android:pathData="M261.8,307.7v-18.3h27.5v-27.5h18.3v45.8H261.8z" />
+    <path
+        android:fillColor="#DB4437"
+        android:pathData="M289.3,170.2v-27.5h-27.5v-18.3h45.8v45.8H289.3z" />
+    <path
+        android:fillColor="@color/colorLauncherForeground"
+        android:pathData="M266.4,266.4h13.7v13.7h-13.7V266.4z" />
+    <path
+        android:fillColor="@color/colorLauncherForeground"
+        android:pathData="M266.4,238.9h13.7v13.7h-13.7V238.9z" />
+    <path
+        android:fillColor="@color/colorLauncherForeground"
+        android:pathData="M252.7,252.7h13.7v13.7h-13.7V252.7z" />
+    <path
+        android:fillColor="@color/colorLauncherForeground"
+        android:pathData="M238.9,266.4h13.7v13.7h-13.7V266.4z" />
+    <path
+        android:fillColor="@color/colorLauncherForeground"
+        android:pathData="M225.2,252.7h13.7v13.7h-13.7V252.7z" />
+    <path
+        android:fillColor="@color/colorLauncherForeground"
+        android:pathData="M252.7,225.2h13.7v13.7h-13.7V225.2z" />
+    <path
+        android:fillColor="@color/colorLauncherForeground"
+        android:pathData="M238.9,238.9h13.7v13.7h-13.7V238.9z" />
+    <path
+        android:fillColor="@color/colorLauncherForeground"
+        android:pathData="M225.2,225.2h13.7v13.7h-13.7V225.2z" />
+    <path
+        android:fillColor="@color/colorLauncherForeground"
+        android:pathData="M151.8,225.2v55h55v-55H151.8z M193.1,266.4h-27.5v-27.5h27.5V266.4z" />
+    <path
+        android:fillColor="@color/colorLauncherForeground"
+        android:pathData="M151.8,151.8v55h55v-55H151.8z M193.1,193.1h-27.5v-27.5h27.5V193.1z" />
+    <path
+        android:fillColor="@color/colorLauncherForeground"
+        android:pathData="M225.2,151.8v55h55v-55H225.2z M266.4,193.1h-27.5v-27.5h27.5V193.1z" />
+</vector>

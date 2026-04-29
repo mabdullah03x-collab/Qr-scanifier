@@ -1,0 +1,465 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- App Manifest -->
+    <string name="app_description">সহজেই সব ধরনের QR কোড এবং বারকোড স্ক্যান করুন। 📷</string>
+
+    <!-- Startup screen -->
+    <string name="welcome">স্বাগতম</string>
+    <string name="summary_browse_terms_of_service_and_privacy_policy">চালিয়ে যেতে আমাদের পরিষেবার শর্তাবলী এবং গোপনীয়তা নীতি পড়ুন এবং সম্মত হন।</string>
+    <string name="browse_terms_of_service_and_privacy_policy"><i><u>পরিষেবার শর্তাবলী</u></i> এবং <i><u>গোপনীয়তা নীতি</u></i> ব্রাউজ করুন</string>
+    <string name="agree">সম্মত হন</string>
+    <string name="tooltip_agree">শর্তাবলী গ্রহণ করুন।</string>
+
+    <!-- Onboarding screen -->
+    <string name="skip">এড়িয়ে যান</string>
+    <string name="back">ফিরে যান</string>
+    <string name="next">পরবর্তী</string>
+    <string name="onboarding_theme_title">আপনার চেহারা চয়ন করুন</string>
+    <string name="onboarding_theme_description">আপনার জন্য সঠিক মনে হয় এমন থিমটি বেছে নিন।</string>
+    <string name="onboarding_theme_follow_system_title">সিস্টেম অনুসরণ করুন</string>
+    <string name="onboarding_theme_follow_system_description">স্বয়ংক্রিয়ভাবে আপনার ডিভাইস সেটিং মেলে।</string>
+    <string name="onboarding_theme_light_title">হালকা থিম</string>
+    <string name="onboarding_theme_light_description">সর্বাধিক বৈসাদৃশ্য সহ উজ্জ্বল রং।</string>
+    <string name="onboarding_theme_dark_title">অন্ধকার থিম</string>
+    <string name="onboarding_theme_dark_description">কম আলোর পরিবেশের জন্য উপযুক্ত।</string>
+    <string name="onboarding_start_title">আমাদের কোথা থেকে শুরু করা উচিত?</string>
+    <string name="onboarding_start_description">অ্যাপটি খোলার সময় আপনি যে প্রথম স্ক্রিনটি দেখেন তা চয়ন করুন।</string>
+    <string name="onboarding_start_scan_description">সরাসরি স্ক্যানারে খুলুন যাতে আপনি তাত্ক্ষণিকভাবে নির্দেশ করতে এবং স্ক্যান করতে পারেন।</string>
+    <string name="onboarding_start_create_description">অবিলম্বে নতুন কোড ডিজাইন করতে নির্মাতার কাছে ঝাঁপ দাও।</string>
+    <string name="onboarding_start_history_description">অ্যাপটি চালু হওয়ার মুহূর্তে আপনার সংরক্ষিত স্ক্যানগুলি পর্যালোচনা করুন।</string>
+    <string name="bottom_navigation_labels_description">নীচের নেভিগেশন বারে লেবেলগুলি কীভাবে উপস্থিত হবে তা স্থির করুন।</string>
+    <string name="onboarding_labels_all">প্রতিটি ট্যাবের জন্য লেবেল দেখান।</string>
+    <string name="onboarding_labels_selected">শুধুমাত্র নির্বাচিত ট্যাবের লেবেল দেখান।</string>
+    <string name="onboarding_labels_hidden">একটি সংক্ষিপ্ত চেহারার জন্য সমস্ত লেবেল লুকান।</string>
+    <string name="privacy_icon">গোপনীয়তা আইকন</string>
+    <string name="onboarding_data_title">আপনার ডেটা নিয়ন্ত্রণ করুন</string>
+    <string name="onboarding_data_subtitle">আমরা কী সংগ্রহ করি তা আপনি সিদ্ধান্ত নিন। আপনি সেটিংসে যেকোনো সময় এগুলি পরিবর্তন করতে পারেন।</string>
+    <string name="onboarding_data_toggle">ব্যবহার এবং ডায়াগনস্টিকস</string>
+    <string name="onboarding_data_active">বিশ্লেষণ সংগ্রহ চালু আছে।</string>
+    <string name="onboarding_data_inactive">বিশ্লেষণ সংগ্রহ বন্ধ আছে।</string>
+    <string name="onboarding_data_ads">ব্যক্তিগতকৃত বিজ্ঞাপন</string>
+    <string name="onboarding_data_ads_desc">আপনার জন্য আরও প্রাসঙ্গিক বিজ্ঞাপন দেখাতে আমাদের সাহায্য করুন।</string>
+    <string name="onboarding_data_ads_disabled">আপনি এখনও বিজ্ঞাপন দেখতে পাবেন, তবে সেগুলি কম প্রাসঙ্গিক হতে পারে।</string>
+    <string name="privacy_policy_link">গোপনীয়তা নীতি</string>
+    <string name="success_icon">সাফল্য আইকন</string>
+    <string name="onboarding_done_title">আপনি সম্পূর্ণ প্রস্তুত!</string>
+    <string name="onboarding_done_subtitle">আপনার পছন্দগুলি সংরক্ষণ করা হয়েছে। অ্যাপটি উপভোগ করুন।</string>
+    <string name="get_started_button">শুরু করুন</string>
+
+    <!-- Main screen -->
+    <string name="menu">মেনু</string>
+
+    <!-- Bottom sheet drawer -->
+    <string name="settings">সেটিংস</string>
+    <string name="help_and_feedback">সহায়তা এবং প্রতিক্রিয়া</string>
+    <string name="updates">আপডেট</string>
+    <string name="share">শেয়ার করুন</string>
+
+    <!-- Scanner tab screen -->
+    <string name="scan">স্ক্যান</string>
+    <string name="scan_image">ছবি স্ক্যান করুন</string>
+    <string name="scan_barcode_from_image_not_found">এই ছবিতে কোনো বারকোড সনাক্ত করা যায়নি।</string>
+    <string name="barcode_error_missing_extra">আমরা এই বারকোডটি খুলতে পারিনি। অনুগ্রহ করে এটি আবার স্ক্যান করার চেষ্টা করুন।</string>
+    <string name="flash">ফ্ল্যাশ</string>
+
+    <!-- Scan Image screen -->
+    <string name="rotate_left">বামে ঘোরান</string>
+    <string name="rotate_right">ডানে ঘোরান</string>
+    <string name="choose_another_image">অন্য একটি ছবি বাছুন</string>
+
+    <!-- Create QR Code tab screen -->
+    <string name="create">তৈরি করুন</string>
+    <string name="qr_code">QR কোড</string>
+    <string name="content_from_clipboard">ক্লিপবোর্ড থেকে সামগ্রী</string>
+    <string name="text">পাঠ্য</string>
+    <string name="url">URL</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="location">অবস্থান</string>
+    <string name="contact_v_card">যোগাযোগ (VCard)</string>
+
+    <string name="more_qr_codes">আরও QR কোড</string>
+    <string name="barcode">বারকোড</string>
+    <string name="all_barcodes_codes">বারকোড এবং অন্যান্য 2D কোড</string>
+
+    <!-- Create QR screen -->
+    <string name="create_qr_code">QR কোড তৈরি করুন</string>
+    <string name="otp">OTP</string>
+    <string name="contact_me_card">যোগাযোগ (MeCard)</string>
+    <string name="event">ইভেন্ট</string>
+    <string name="sms">SMS</string>
+    <string name="mms">MMS</string>
+
+    <!-- Create QR Code - Url screen -->
+    <string name="alternatively">অন্যথায়:</string>
+    <string name="summary_alternatively_url">- আপনার ব্রাউজার অ্যাপটি খুলুন\n- একটি ওয়েবসাইট লোড করুন\n- মেনু থেকে \"শেয়ার\" ক্লিক করুন\n- এই অ্যাপটি নির্বাচন করুন।</string>
+
+    <!-- Create QR Code - Wi-Fi screen -->
+    <string name="encryption">এনক্রিপশন</string>
+    <string name="network_name">নেটওয়ার্কের নাম</string>
+    <string name="password">পাসওয়ার্ড</string>
+    <string name="hidden">লুকানো</string>
+
+    <!-- Create QR Code - Location screen -->
+    <string name="latitude">অক্ষাংশ</string>
+    <string name="longitude">দ্রাঘিমাংশ</string>
+    <string name="altitude">উচ্চতা (ঐচ্ছিক)</string>
+
+    <!-- Create QR Code - Contact (VCard) screen -->
+    <string name="contacts">পরিচিতি</string>
+    <string name="first_name">নামের প্রথম অংশ</string>
+    <string name="last_name">নামের শেষাংশ</string>
+    <string name="organization">সংগঠন</string>
+    <string name="job">কাজ</string>
+    <string name="email">ইমেল</string>
+    <string name="phone">ফোন</string>
+    <string name="fax">ফ্যাক্স</string>
+    <string name="website">ওয়েবসাইট</string>
+    <string name="summary_alternatively_contact">- আপনার পরিচিতি অ্যাপটি খুলুন\n- একটি বিদ্যমান পরিচিতি খুলুন বা একটি নতুন তৈরি করুন\n- মেনু থেকে \"শেয়ার\" ক্লিক করুন\n- এই অ্যাপটি নির্বাচন করুন</string>
+
+    <!-- Create QR Code - OTP screen -->
+    <string name="type">প্রকার</string>
+    <string name="algorithm">অ্যালগরিদম</string>
+    <string name="issuer">ইস্যুকারী</string>
+    <string name="account">অ্যাকাউন্ট</string>
+    <string name="period">সময়কাল</string>
+    <string name="hint_counter">কাউন্টার</string>
+    <string name="secret">গোপন</string>
+    <string name="random_secret">এলোমেলো গোপন</string>
+
+    <!-- Create QR Code - Event screen -->
+    <string name="title">শিরোনাম</string>
+    <string name="organizer">আয়োজক</string>
+    <string name="summary">সারসংক্ষেপ</string>
+    <string name="start_date">শুরুর তারিখ</string>
+    <string name="end_date">শেষ তারিখ</string>
+
+    <!-- Create QR Code - MMS screen -->
+    <string name="hint_subject">বিষয়</string>
+
+    <!-- Create QR Code - Message fields -->
+    <string name="hint_message">বার্তা</string>
+
+    <!-- Create QR Code - Bitcoin screen -->
+    <string name="bitcoin">বিটকয়েন</string>
+    <string name="cryptocurrency">ক্রিপ্টোকারেন্সি</string>
+    <string name="receiver_address">প্রাপকের ঠিকানা</string>
+    <string name="amount">পরিমাণ</string>
+    <string name="label">লেবেল</string>
+
+    <!-- Create QR Code - Bookmark screen -->
+    <string name="bookmark">বুকমার্ক</string>
+
+    <!-- Create QR Code - App screen -->
+    <string name="app">অ্যাপ</string>
+
+    <!-- QR Code Details screen -->
+    <string name="increase_brightness">উজ্জ্বলতা বাড়ান</string>
+    <string name="decrease_brightness">উজ্জ্বলতা কমান</string>
+    <string name="add_to_favorites">প্রিয়তে যোগ করুন</string>
+    <string name="delete">মুছে ফেলুন</string>
+    <string name="share_as_text">পাঠ্য হিসাবে ভাগ করুন</string>
+    <string name="copy_to_clipboard">ক্লিপবোর্ডে অনুলিপি করুন</string>
+    <string name="save_as_text">পাঠ্য হিসাবে সংরক্ষণ করুন</string>
+    <string name="share_as_image">ছবি হিসাবে ভাগ করুন</string>
+    <string name="save_as_image">ছবি হিসাবে সংরক্ষণ করুন</string>
+    <string name="print">প্রিন্ট</string>
+
+    <!-- Create Bar Code - App screen -->
+    <string name="create_barcode">বারকোড তৈরি করুন</string>
+    <string name="barcodes_2d">2D বারকোড</string>
+    <string name="barcodes_1d">1D বারকোড</string>
+
+    <!-- Special character hints -->
+    <string name="text_without_special_characters">বিশেষ অক্ষর ছাড়া পাঠ্য</string>
+    <string name="text_in_upper_case_without_special_characters">বিশেষ অক্ষর ছাড়া বড় হাতের পাঠ্য</string>
+
+    <!-- Generic digits hints -->
+    <string name="digits">অঙ্ক</string>
+    <string name="seven_digits">৭টি অঙ্ক</string>
+    <string name="eleven_digits">১১টি অঙ্ক</string>
+    <string name="twelve_digits">১২টি অঙ্ক</string>
+    <string name="even_number_of_digits">জোড় সংখ্যক অঙ্ক</string>
+
+    <!-- History screen -->
+    <string name="history">ইতিহাস</string>
+    <string name="all">সব</string>
+    <string name="favorites">প্রিয়</string>
+    <string name="history_empty_message">আপনার এখনও কোনো সংরক্ষিত স্ক্যান নেই। এটি এখানে দেখতে একটি কোড স্ক্যান করুন বা তৈরি করুন।</string>
+    <string name="export_your_history">আপনার ইতিহাস রপ্তানি করুন</string>
+
+    <!-- Export History screen -->
+    <string name="export_history">ইতিহাস রপ্তানি করুন</string>
+    <string name="export_as">হিসাবে রপ্তানি করুন</string>
+    <string name="file_name">ফাইলের নাম</string>
+    <string name="export">রপ্তানি করুন</string>
+
+    <!-- Settings screen -->
+    <string name="notifications">বিজ্ঞপ্তি</string>
+    <string name="summary_settings_notifications_overview">অ্যাপ বিজ্ঞপ্তি পরিচালনা করুন</string>
+    <string name="display">প্রদর্শন</string>
+    <string name="summary_settings_display_overview">আপনার অ্যাপের চেহারা এবং অনুভূতি ব্যক্তিগতকৃত করুন</string>
+    <string name="scanner">স্ক্যানার</string>
+    <string name="summary_settings_scanner_overview">স্ক্যানিং কীভাবে আচরণ করে এবং ক্যামেরা কীভাবে সাড়া দেয় তা সামঞ্জস্য করুন</string>
+    <string name="summary_settings_history_overview">স্ক্যানগুলি কীভাবে সংরক্ষিত হয় তা নিয়ন্ত্রণ করুন এবং আপনার ইতিহাস পরিচালনা করুন</string>
+    <string name="security_and_privacy">নিরাপত্তা এবং গোপনীয়তা</string>
+    <string name="summary_settings_security_privacy_overview">আপনার গোপনীয়তা সেটিংস পরিচালনা করুন</string>
+    <string name="advanced">উন্নত</string>
+    <string name="summary_settings_advanced_overview">আরও উন্নত সেটিংস অন্বেষণ করুন</string>
+    <string name="about">সম্পর্কে</string>
+    <string name="summary_settings_about_overview">%1$s সম্পর্কে আরও জানুন</string>
+
+    <!-- Display Settings screen -->
+    <string name="appearance">চেহারা</string>
+    <string name="theme">থিম</string>
+    <string name="follow_system">সিস্টেম মোড অনুসরণ করুন</string>
+    <string name="light_mode">হালকা মোড</string>
+    <string name="dark_mode">অন্ধকার মোড</string>
+    <string name="auto_battery_mode">অটো ব্যাটারি ডার্ক মোড</string>
+    <string name="summary_preference_settings_theme">অ্যাপটি কেমন দেখায় তা চয়ন করুন। বর্তমান: %1$s</string>
+    <string name="navigation">নেভিগেশন</string>
+    <string name="default_tab">ডিফল্ট ট্যাব</string>
+    <string name="summary_preference_settings_default_tab">চালু করার সময় আপনি যে প্রথম স্ক্রিনটি দেখেন তা বাছুন। বর্তমান: %1$s</string>
+    <string name="bottom_navigation_bar_labels">নীচের নেভিগেশন বারের লেবেল</string>
+    <string name="labeled">লেবেলযুক্ত</string>
+    <string name="selected_variant">নির্বাচিত</string>
+    <string name="unlabeled">লেবেলবিহীন</string>
+    <string name="summary_preference_settings_bottom_navigation_bar_labels">নীচের বারে লেবেলগুলি কীভাবে উপস্থিত হয় তা নিয়ন্ত্রণ করুন। বর্তমান: %1$s</string>
+    <string name="inverse_colors">বিপরীত রং</string>
+    <string name="summary_preference_settings_inverse_colors">অন্ধকার পটভূমিতে সাদা সামগ্রী এবং অন্ধকার মোড সহ কোডগুলি দেখান</string>
+    <string name="language">ভাষা</string>
+    <string name="summary_preference_settings_language_value">অ্যাপের ভাষা চয়ন করুন। বর্তমান: %1$s</string>
+    <string name="summary_preference_settings_language">অ্যাপে ব্যবহৃত ভাষা পরিবর্তন করে</string>
+
+    <!-- Scanner Settings screen -->
+    <string name="open_content_automatically">স্ক্যান করা কোডগুলির সামগ্রী স্বয়ংক্রিয়ভাবে খুলুন</string>
+    <string name="summary_preference_settings_open_content_automatically">ক্ষতিকারক সামগ্রী খুলতে পারে</string>
+    <string name="summary_preference_settings_copy_to_clipboard">স্ক্যান করা বারকোড ক্লিপবোর্ডে অনুলিপি করুন</string>
+    <string name="simple_auto_focus">সাধারণ অটো ফোকাস মোড</string>
+    <string name="summary_preference_settings_simple_auto_focus">শুধুমাত্র যদি আপনার ফোকাস করতে সমস্যা হয় তবে সক্ষম করুন।</string>
+    <string name="summary_preference_settings_enable_flash_on_start">শুরুতে ফ্ল্যাশ সক্ষম করুন</string>
+    <string name="vibrate">কম্পন</string>
+    <string name="summary_preference_settings_vibrate">স্ক্যান করার সময় কম্পন করুন</string>
+    <string name="continuous_scanning">ক্রমাগত স্ক্যানিং</string>
+    <string name="summary_preference_settings_continuous_scanning">শুধুমাত্র ইতিহাসে স্ক্যানগুলি সংরক্ষণ করুন</string>
+    <string name="confirm_scans_manually">স্ক্যানগুলি ম্যানুয়ালি নিশ্চিত করুন</string>
+    <string name="summary_preference_settings_confirm_scans_manually">দুর্ঘটনাক্রমে স্ক্যান করা এড়িয়ে চলুন।</string>
+    <string name="camera">ক্যামেরা</string>
+    <string name="summary_preference_settings_camera">আপনি স্ক্যানিং শুরু করার সময় কোন ক্যামেরা খোলে তা নির্বাচন করুন।</string>
+    <string name="front">সামনে</string>
+    <string name="camera_back">পিছনে</string>
+    <string name="supported_formats">সমর্থিত বিন্যাস</string>
+    <string name="summary_preference_settings_supported_formats">স্ক্যানার যে বারকোড বিন্যাসগুলি সন্ধান করে তা বাছুন।</string>
+
+    <!-- History Settings screen -->
+    <string name="save_scanned_barcodes_to_history">স্ক্যান করা বারকোড ইতিহাসে সংরক্ষণ করুন</string>
+    <string name="summary_preference_settings_save_scanned_barcodes">প্রতিটি স্ক্যান সংরক্ষণ করুন যাতে আপনি পরে এটি পুনরায় দেখতে পারেন</string>
+    <string name="save_created_barcodes_to_history">তৈরি করা বারকোড ইতিহাসে সংরক্ষণ করুন</string>
+    <string name="summary_preference_settings_save_created_barcodes">আপনার তৈরি করা কোডগুলি সহজে খুঁজে পাওয়ার জন্য রাখুন</string>
+    <string name="do_not_save_duplicates">অনুলিপি সংরক্ষণ করবেন না</string>
+    <string name="summary_preference_settings_do_not_save_duplicates">ইতিহাসে অনুলিপি এড়িয়ে চলুন</string>
+    <string name="clear_history">ইতিহাস সাফ করুন</string>
+    <string name="summary_preference_settings_clear_history">ডিভাইস থেকে সমস্ত সংরক্ষিত স্ক্যান সরান</string>
+    <string name="summary_delete_history">ইতিহাস মুছে ফেলবেন?</string>
+
+    <!-- Security & Privacy Settings screen -->
+    <string name="privacy">গোপনীয়তা</string>
+    <string name="privacy_policy">গোপনীয়তা নীতি</string>
+    <string name="summary_preference_settings_privacy_policy">আপনার ডেটা কীভাবে পরিচালনা করা হয় তা নিয়ন্ত্রণকারী নীতিটি দেখুন</string>
+    <string name="terms_of_service">পরিষেবার শর্তাবলী</string>
+    <string name="summary_preference_settings_terms_of_service">এই পরিষেবাটি ব্যবহার করার সময় আপনি যে শর্তাবলীতে সম্মত হন তা পর্যালোচনা করুন</string>
+    <string name="code_of_conduct">আচরণবিধি</string>
+    <string name="summary_preference_settings_code_of_conduct">পরিষেবার মধ্যে আচরণের নিয়ম এবং নির্দেশিকা বুঝুন</string>
+    <string name="permissions">অনুমতি</string>
+    <string name="summary_preference_settings_permissions">পরিষেবাকে দেওয়া অনুমতিগুলি পরিচালনা করুন</string>
+    <string name="usage_and_diagnostics">ব্যবহার এবং ডায়াগনস্টিকস</string>
+    <string name="summary_preference_settings_usage_and_diagnostics">অ্যাপ-মধ্যস্থ অভিজ্ঞতা উন্নত করতে ডেটা ভাগ করুন</string>
+    <string name="summary_usage_and_diagnostics">ব্যবহার ডেটা, অ্যানালিটিক্স এবং বিজ্ঞাপনের পছন্দ কীভাবে সংগ্রহ করা হয় তা পরিচালনা করুন।</string>
+    <string name="advanced_privacy_settings">উন্নত গোপনীয়তা সেটিংস</string>
+    <string name="personalized_ads">ব্যক্তিগতকৃত বিজ্ঞাপন</string>
+    <string name="summary_personalized_ads">আপনার জন্য বিজ্ঞাপন কীভাবে ব্যক্তিগতকৃত হবে তা আপডেট করতে সম্মতি ফর্ম পর্যালোচনা করুন।</string>
+    <string name="consent_update_failed">এই মুহূর্তে আপনার গোপনীয়তার পছন্দ আপডেট করা যাচ্ছে না। অনুগ্রহ করে পরে আবার চেষ্টা করুন।</string>
+    <string name="learn_more">আরও জানুন</string>
+    <string name="consent_category_analytics_title">অ্যানালিটিক্স</string>
+    <string name="consent_analytics_storage_title">অ্যানালিটিক্স ডেটা</string>
+    <string name="consent_analytics_storage_description">অ্যাপ উন্নত করতে বেনামী ব্যবহার ডেটা শেয়ার করার অনুমতি দিন।</string>
+    <string name="consent_category_advertising_title">বিজ্ঞাপন</string>
+    <string name="consent_ad_storage_title">বিজ্ঞাপন সংরক্ষণ</string>
+    <string name="consent_ad_storage_description">আপনার ডিভাইসে বিজ্ঞাপন-সম্পর্কিত শনাক্তকারী সংরক্ষণের অনুমতি দিন।</string>
+    <string name="consent_ad_user_data_title">বিজ্ঞাপনের ব্যবহারকারীর ডেটা</string>
+    <string name="consent_ad_user_data_description">বিজ্ঞাপন অংশীদারদের সাথে অ্যাপ কার্যকলাপ ভাগ করার অনুমতি দিন।</string>
+    <string name="consent_ad_personalization_title">বিজ্ঞাপন ব্যক্তিগতকরণ</string>
+    <string name="consent_ad_personalization_description">আপনার পছন্দ অনুযায়ী বিজ্ঞাপন ব্যক্তিগতকরণের অনুমতি দিন।</string>
+    <string name="legal">আইনি</string>
+    <string name="legal_notices">আইনি নোটিশ</string>
+    <string name="summary_preference_settings_legal_notices">পরিষেবা সম্পর্কে আইনি তথ্য দেখুন</string>
+    <string name="license">লাইসেন্স</string>
+
+    <!-- Permissions Settings screen -->
+    <string name="normal">সাধারণ</string>
+    <string name="access_network_state">নেটওয়ার্ক অবস্থা অ্যাক্সেস করুন [ACCESS_NETWORK_STATE]</string>
+    <string name="summary_preference_permissions_access_network_state">অ্যাপটিকে নেটওয়ার্ক সংযোগ পরীক্ষা করতে এবং Wi-Fi সম্পর্কে তথ্য পুনরুদ্ধার করতে দেয়, যার মধ্যে রয়েছে সক্ষম স্থিতি এবং সংযুক্ত Wi-Fi ডিভাইসের নাম।</string>
+    <string name="ad_id">বিজ্ঞাপন আইডি [AD_ID]</string>
+    <string name="summary_preference_permissions_ad_id">অ্যাপটিকে ব্যবহারকারীর ডিভাইসের সাথে সম্পর্কিত বিজ্ঞাপন শনাক্তকারী পুনরুদ্ধার এবং ব্যবহার করতে দেয়, ব্যক্তিগতকৃত বিজ্ঞাপন প্রদান করে, বিজ্ঞাপনের কার্যকারিতা পরিমাপ করে এবং Android 13 বা তার পরবর্তী ডিভাইসগুলিতে বিজ্ঞাপন দেখায়।</string>
+    <string name="billing">বিলিং [BILLING]</string>
+    <string name="summary_preference_permissions_billing">অ্যাপটিকে অ্যাপ-মধ্যস্থ কেনাকাটা এবং অনুদান পরিচালনা করতে Google Play বিলিং লাইব্রেরি ব্যবহার করতে দেয়।</string>
+    <string name="check_license">লাইসেন্স পরীক্ষা করুন [CHECK_LICENSE]</string>
+    <string name="summary_preference_permissions_check_license">অ্যাপটিকে লাইসেন্স চুক্তির সাথে তার সম্মতি যাচাই করতে এবং মেধা সম্পত্তি রক্ষা করার জন্য লাইসেন্সিং শর্তাবলী প্রয়োগ করতে দেয়।</string>
+    <string name="foreground_service">ফোরগ্রাউন্ড পরিষেবা [FOREGROUND_SERVICE]</string>
+    <string name="summary_preference_permissions_foreground_service">অ্যাপটিকে ফোরগ্রাউন্ডে চালিত পরিষেবাগুলি তৈরি এবং ব্যবহার করতে দেয়, তাদের অন্যান্য পটভূমি প্রক্রিয়াগুলির উপর অগ্রাধিকার দেয় এবং কর্মক্ষমতা এবং নির্ভরযোগ্যতা উন্নত করে।</string>
+    <string name="internet">ইন্টারনেট [INTERNET]</string>
+    <string name="summary_preference_permissions_internet">অ্যাপটিকে ত্রুটি প্রতিবেদন পাঠাতে বা আপডেটের জন্য পরীক্ষা করতে একটি ইন্টারনেট সংযোগ স্থাপন করতে দেয়।</string>
+    <string name="vibrate_permission">কম্পন [VIBRATE]</string>
+    <string name="summary_preference_permissions_vibrate">একটি QR কোড স্ক্যান করা হলে অ্যাপটিকে কম্পন করতে দেয়।</string>
+    <string name="change_wifi_state">Wi-Fi [CHANGE_WIFI_STATE]</string>
+    <string name="summary_preference_permissions_change_wifi_state">QR কোড স্ক্যান করে অ্যাপটিকে Wi-Fi নেটওয়ার্কে সংযোগ করতে দেয়।</string>
+    <string name="runtime">রানটাইম</string>
+    <string name="post_notifications">বিজ্ঞপ্তি পোস্ট করুন [POST_NOTIFICATIONS]</string>
+    <string name="summary_preference_permissions_post_notifications">Android 13 বা তার পরবর্তী সংস্করণ সহ ডিভাইসগুলিতে অ্যাপটিকে বিজ্ঞপ্তি প্রদর্শন করতে দেয়।</string>
+    <string name="camera_permission">ক্যামেরা [CAMERA]</string>
+    <string name="summary_preference_permissions_camera">Google কোড স্ক্যানার অ্যাপের সাথে ক্যামেরা ফিড শেয়ার না করেই QR এবং বারকোড ক্যাপচার পরিচালনা করে।</string>
+    <string name="read_contacts">পরিচিতি পড়ুন [READ_CONTACTS]</string>
+    <string name="summary_preference_permissions_read_contacts">অ্যাপটিকে আপনার পরিচিতি তালিকার একটি পরিচিতি থেকে একটি QR কোড তৈরি করতে দেয়।</string>
+    <string name="read_storage">স্টোরেজ পড়ুন [READ_EXTERNAL_STORAGE]</string>
+    <string name="summary_preference_permissions_read_storage">অ্যাপটিকে আপনার স্টোরেজ অ্যাক্সেস করতে দেয় যাতে আপনি আপনার QR কোড বা বারকোড পাঠ্য বা ছবি হিসাবে সংরক্ষণ করতে পারেন।</string>
+    <string name="read_images">ছবি পড়ুন [READ_IMAGES]</string>
+    <string name="summary_preference_permissions_read_images">অ্যাপটিকে আপনার ডিভাইস থেকে ছবি পড়তে দেয় যাতে আপনি Android 13 বা তার পরবর্তী সংস্করণ চালিত ডিভাইসগুলিতে QR কোড এবং বারকোডের জন্য সেগুলি স্ক্যান করতে পারেন।</string>
+    <string name="write_storage">স্টোরেজ লিখুন [WRITE_EXTERNAL_STORAGE]</string>
+    <string name="summary_preference_permissions_write_storage">অ্যাপটিকে আপনার স্টোরেজে লিখতে দেয় যাতে আপনি ফাইল সংরক্ষণ করতে পারেন, যেমন ফটো, ভিডিও এবং নথি।</string>
+    <string name="special">বিশেষ</string>
+    <string name="access_notification_policy">বিজ্ঞপ্তি নীতি অ্যাক্সেস করুন [ACCESS_NOTIFICATION_POLICY]</string>
+    <string name="summary_preference_permissions_access_notification_policy">অ্যাপটিকে ডিভাইসের বিজ্ঞপ্তি নীতি অ্যাক্সেস এবং সংশোধন করতে দেয়, ব্যবহারকারীর কাছে বিজ্ঞপ্তিগুলি কীভাবে এবং কখন প্রদর্শিত হয় তা নিয়ন্ত্রণ করে এবং কাস্টম বিজ্ঞপ্তি পরিচালনার বৈশিষ্ট্য সরবরাহ করে।</string>
+
+    <!-- Advanced Settings screen -->
+    <string name="search_engines">সার্চ ইঞ্জিন</string>
+    <string name="summary_preference_settings_search_engines">ওয়েব অনুসন্ধানের জন্য একটি সার্চ ইঞ্জিন চয়ন করুন</string>
+    <string name="none">কোনোটিই নয়</string>
+    <string name="ask_every_time">প্রতিবার জিজ্ঞাসা করুন</string>
+    <string name="error_reporting">ত্রুটি প্রতিবেদন</string>
+    <string name="bug_report">বাগ রিপোর্ট</string>
+    <string name="summary_preference_settings_bug_report">অ্যাপের GitHub সংগ্রহস্থলের সমস্যা পৃষ্ঠায় বাগ রিপোর্ট এবং বৈশিষ্ট্য অনুরোধ পাঠান</string>
+    <string name="cache_management">ক্যাশে ব্যবস্থাপনা</string>
+    <string name="clear_cache">ক্যাশে সাফ করুন</string>
+    <string name="summary_preference_settings_cache_management">অস্থায়ী অ্যাপ্লিকেশন ডেটা সাফ করুন</string>
+
+    <!-- About Settings screen -->
+    <string name="app_info">অ্যাপ তথ্য</string>
+    <string name="application_build_version">অ্যাপ্লিকেশন বিল্ড সংস্করণ</string>
+    <string name="open_source_licenses">ওপেন সোর্স লাইসেন্স</string>
+    <string name="summary_preference_settings_open_source_licenses">আমরা যে লাইব্রেরিগুলি ব্যবহার করি তার জন্য লাইসেন্স দেখুন</string>
+    <string name="device_info">ডিভাইস তথ্য</string>
+    <string name="app_build">অ্যাপ বিল্ড: রিলিজ\n%1$s\n%2$s\n%3$s\n%4$s\n%5$s</string>
+    <string name="manufacturer">প্রস্তুতকারক:</string>
+    <string name="device_model">ডিভাইস মডেল:</string>
+    <string name="android_version">অ্যান্ড্রয়েড সংস্করণ:</string>
+    <string name="api_level">API স্তর:</string>
+
+    <!-- Help screen -->
+    <string name="help">সহায়তা</string>
+    <string name="view_in_google_play">Google Play Store-এ দেখুন</string>
+    <string name="beta_program">বিটা প্রোগ্রাম</string>
+    <string name="faq">প্রায়শই জিজ্ঞাসিত প্রশ্নাবলী</string>
+    <string name="question_1">QR &amp; বার কোড স্ক্যানার প্লাস কী?</string>
+    <string name="summary_preference_faq_1">QR &amp; বার কোড স্ক্যানার প্লাস একটি বিনামূল্যের অ্যাপ যা আপনাকে QR কোড স্ক্যান এবং তৈরি করতে দেয়। এটি QR, ডেটা ম্যাট্রিক্স, অ্যাজটেক, UPC, EAN এবং আরও অনেক কিছু সহ সমস্ত সাধারণ বারকোড বিন্যাস স্ক্যান করতে পারে।</string>
+    <string name="question_2">QR &amp; বার কোড স্ক্যানার প্লাস ব্যবহারের সুবিধা কী?</string>
+    <string name="summary_preference_faq_2">QR &amp; বার কোড স্ক্যানার প্লাস একটি শক্তিশালী, বহুমুখী এবং বিনামূল্যের অ্যাপ যা সমস্ত সাধারণ বারকোড বিন্যাস স্ক্যান করতে পারে, অন্ধকারে স্ক্যান করতে ফ্ল্যাশলাইট ব্যবহার করতে পারে, দূর থেকে বারকোড পড়তে জুম করতে পারে, Wi-Fi-এ সংযোগ করতে পারে, পাঠ্য, পরিচিতি, অ্যাপ, বুকমার্ক এবং ক্লিপবোর্ড থেকে QR কোড তৈরি করতে পারে এবং এর একটি সহজ এবং স্বজ্ঞাত ইন্টারফেস রয়েছে।</string>
+    <string name="question_3">QR &amp; বার কোড স্ক্যানার প্লাসের জন্য সিস্টেমের প্রয়োজনীয়তা কী?</string>
+    <string name="summary_preference_faq_3">QR &amp; বার কোড স্ক্যানার প্লাস Android 8.0 (Oreo) বা উচ্চতর সংস্করণে চালিত সমস্ত Android ডিভাইসের সাথে সামঞ্জস্যপূর্ণ।</string>
+    <string name="question_4">আমি কীভাবে QR &amp; বার কোড স্ক্যানার প্লাস দিয়ে একটি QR কোড স্ক্যান করব?</string>
+    <string name="summary_preference_faq_4">QR &amp; বার কোড স্ক্যানার প্লাস দিয়ে একটি QR কোড স্ক্যান করতে, কেবল অ্যাপটি খুলুন এবং আপনার ফোনের ক্যামেরাটি QR কোডের দিকে নির্দেশ করুন। অ্যাপটি স্বয়ংক্রিয়ভাবে কোডটি স্ক্যান করবে এবং ফলাফলগুলি প্রদর্শন করবে।</string>
+    <string name="question_5"> আমি কীভাবে QR &amp; বার কোড স্ক্যানার প্লাস দিয়ে একটি QR কোড তৈরি করব?</string>
+    <string name="summary_preference_faq_5">QR &amp; বার কোড স্ক্যানার প্লাস দিয়ে একটি QR কোড তৈরি করতে, অ্যাপটি খুলুন এবং \'তৈরি করুন\' মেনুতে যান। আপনি যে ধরনের QR কোড বা বার কোড চান তা চয়ন করুন এবং আপনি QR কোডে যে ডেটা অন্তর্ভুক্ত করতে চান তা লিখুন এবং \'তৈরি করুন\' বোতামে আলতো চাপুন। অ্যাপটি তখন একটি QR কোড তৈরি করবে যা আপনি সংরক্ষণ বা ভাগ করতে পারেন।</string>
+    <string name="question_6">আমি কীভাবে QR &amp; বার কোড স্ক্যানার প্লাসের থিম পরিবর্তন করব?</string>
+    <string name="summary_preference_faq_6">QR &amp; বার কোড স্ক্যানার প্লাসের থিম অ্যাপের সেটিংসে গিয়ে এবং পছন্দসই থিম নির্বাচন করে পরিবর্তন করা যেতে পারে।</string>
+    <string name="question_7">আমি কীভাবে একটি বাগ রিপোর্ট করব?</string>
+    <string name="summary_preference_faq_7">আপনি যদি QR &amp; বার কোড স্ক্যানার প্লাসে একটি বাগ খুঁজে পান, আপনি অ্যাপের GitHub পৃষ্ঠায় গিয়ে এবং একটি নতুন সমস্যা তৈরি করে এটি রিপোর্ট করতে পারেন।</string>
+    <string name="question_8">QR &amp; বার কোড স্ক্যানার প্লাস ব্যবহার করা কি নিরাপদ?</string>
+    <string name="summary_preference_faq_8">QR &amp; বার কোড স্ক্যানার প্লাস ব্যবহার করার জন্য একটি নিরাপদ অ্যাপ। অ্যাপটি শুধুমাত্র Firebase Crashlytics এবং Firebase Analytics-এর মাধ্যমে ত্রুটি লগ সংগ্রহ করে, যা বন্ধ করা যেতে পারে।</string>
+    <string name="question_9">আমি কীভাবে অ্যাপের ডেভেলপারের সাথে যোগাযোগ করব?</string>
+    <string name="summary_preference_faq_9">অ্যাপটি নিয়ে আপনার কোনো প্রশ্ন বা সমস্যা থাকলে, আপনি অ্যাপের \'সহায়তা এবং প্রতিক্রিয়া\' পৃষ্ঠার মাধ্যমে ডেভেলপারের সাথে যোগাযোগ করতে পারেন।</string>
+    <string name="contact_support_title">সহায়তার সাথে যোগাযোগ করুন</string>
+    <string name="contact_support_description">আপনার লক্ষ্যে পৌঁছাতে সহায়তা পেতে বিশদ ভাগ করুন</string>
+    <string name="send_feedback">প্রতিক্রিয়া পাঠান</string>
+    <string name="contact_support_email_subject">%1$s-এর জন্য সহায়তা অনুরোধ</string>
+    <string name="contact_support_email_body">হ্যালো,\n\nআমার QR &amp; বার কোড স্ক্যানার প্লাস নিয়ে সহায়তা প্রয়োজন।\n\nধন্যবাদ!</string>
+    <string name="version_info">সংস্করণ তথ্য</string>
+    <string name="version">সংস্করণ %1$s</string>
+    <string name="faq_state_collapsed">সংকুচিত</string>
+    <string name="faq_state_expanded">প্রসারিত</string>
+
+    <!-- Help &amp; Support -->
+    <string name="support_link_unavailable">এই অনুরোধটি পরিচালনা করার জন্য কোনো ইমেল অ্যাপ উপলব্ধ নেই।</string>
+
+    <!-- Support Screen -->
+    <string name="support_the_developer">ডেভেলপারকে সমর্থন করুন</string>
+    <string name="paid_support">প্রদেয় সহায়তা</string>
+    <string name="summary_donations">ভবিষ্যতের উন্নয়নে সহায়তা করার জন্য এককালীন অনুদানের পরিমাণ চয়ন করুন।</string>
+    <string name="non_paid_support">অ-প্রদেয় সহায়তা</string>
+    <string name="web_ad">আমাদের সহায়তা পৃষ্ঠা দেখুন</string>
+    <string name="support_purchase_thank_you">অ্যাপটিকে সমর্থন করার জন্য আপনাকে অনেক ধন্যবাদ! 🎉</string>
+    <string name="support_purchase_restored">আপনার সমর্থন পুনরুদ্ধার করা হয়েছে।</string>
+    <string name="support_purchase_revoked">আপনার সমর্থন ক্রয় প্রত্যাহার করা হয়েছে।</string>
+    <string name="support_purchase_error">কিছু একটা গোলমাল হয়েছে। অনুগ্রহ করে শীঘ্রই আবার চেষ্টা করুন।</string>
+
+    <!-- Advertisement -->
+    <string name="ad_attribution">বিজ্ঞাপন</string>
+
+    <!-- Sharing -->
+    <string name="share_subject">এখনই চেষ্টা করুন!!!</string>
+    <string name="share_using">ব্যবহার করে শেয়ার করুন…</string>
+
+    <!-- Save barcode screen -->
+    <string name="save_as">হিসাবে সংরক্ষণ করুন</string>
+    <string name="save">সংরক্ষণ করুন</string>
+
+    <!-- Dialogs -->
+    <string name="confirm">নিশ্চিত করুন</string>
+    <string name="error">ত্রুটি</string>
+    <string name="something_went_wrong">কিছু একটা গোলমাল হয়েছে</string>
+    <string name="dialog_delete">মুছে ফেলবেন?</string>
+    <string name="edit_name">নাম সম্পাদনা করুন</string>
+    <string name="require_restart">পুনরায় চালু করতে হবে!</string>
+    <string name="summary_require_restart">কার্যকর করতে অনুগ্রহ করে অ্যাপটি পুনরায় চালু করুন!</string>
+
+    <!-- QR Code Details screen -->
+    <string name="add_to_calendar">ক্যালেন্ডারে যোগ করুন</string>
+    <string name="add_to_contacts">পরিচিতিতে যোগ করুন</string>
+    <string name="call" tools:ignore="StringFormatCount">%s-কে কল করুন</string>
+    <string name="send_sms_mms_to">%s-কে SMS/MMS পাঠান</string>
+    <string name="email_to">%s-কে ইমেল করুন</string>
+    <string name="show_location">অবস্থান দেখান</string>
+    <string name="connect_to_wifi">Wi-Fi-এর সাথে সংযোগ করুন</string>
+    <string name="open_wifi_settings">Wi-Fi সেটিংস খুলুন</string>
+    <string name="copy_network_name">নেটওয়ার্কের নাম অনুলিপি করুন</string>
+    <string name="copy_network_password">নেটওয়ার্ক পাসওয়ার্ড অনুলিপি করুন</string>
+    <string name="open_app">অ্যাপ খুলুন</string>
+    <string name="open_in_market">মার্কেটে খুলুন</string>
+    <string name="open_in_youtube">Youtube-এ খুলুন</string>
+    <string name="save_to_bookmark">বুকমার্কে সংরক্ষণ করুন</string>
+    <string name="open_link">লিঙ্ক খুলুন</string>
+    <string name="open_in_other_app">অন্য অ্যাপে খুলুন</string>
+    <string name="show_password">পাসওয়ার্ড দেখান</string>
+    <string name="search_on_the_web">ওয়েবে অনুসন্ধান করুন</string>
+    <string name="connecting">সংযুক্ত হচ্ছে…</string>
+    <string name="tooltip_view_code">কোড দেখুন</string>
+
+    <!-- QR Code Details - OTP -->
+    <string name="unable_to_generate_password">পাসওয়ার্ড তৈরি করা যাচ্ছে না</string>
+    <string name="error_missing_otp_data">OTP বিবরণ প্রদর্শন করা যাচ্ছে না।</string>
+    <string name="counter">কাউন্টার: %s</string>
+    <string name="timer_left">%1$s:%2$s বাকি</string>
+    <string name="refresh">রিফ্রেশ</string>
+    <string name="tooltip_generate_new_secret">একটি নতুন গোপন তৈরি করুন</string>
+
+    <!-- Barcode schema labels -->
+    <string name="youtube_url">Youtube URL</string>
+    <string name="barcode_schema_boarding_pass">বোর্ডিং পাস</string>
+
+    <!-- Snackbars -->
+    <string name="saved">সংরক্ষিত</string>
+    <string name="snack_unable_to_open_google_play_store">Google Play Store খোলা যাচ্ছে না।</string>
+    <string name="snack_copied_to_clipboard">ক্লিপবোর্ডে অনুলিপি করা হয়েছে! 📋</string>
+    <string name="snack_saved_to_downloads">ডাউনলোডে সংরক্ষিত হয়েছে!</string>
+    <string name="snack_saved_to_gallery">গ্যালারিতে সংরক্ষিত হয়েছে</string>
+    <string name="snack_no_app_found">এই ক্রিয়ার জন্য কোনো অ্যাপ পাওয়া যায়নি। অনুগ্রহ করে একটি সামঞ্জস্যপূর্ণ অ্যাপ ইনস্টল করুন।</string>
+    <string name="snack_feedback">আমাদের রেটিং দেওয়ার জন্য ধন্যবাদ! ❤️</string>
+</resources>

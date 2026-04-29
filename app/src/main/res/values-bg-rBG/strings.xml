@@ -1,0 +1,465 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- App Manifest -->
+    <string name="app_description">Сканирайте лесно всякакви QR кодове и баркодове. 📷</string>
+
+    <!-- Startup screen -->
+    <string name="welcome">Добре дошли</string>
+    <string name="summary_browse_terms_of_service_and_privacy_policy">Прочетете и се съгласете с нашите Условия за ползване и Политика за поверителност, за да продължите.</string>
+    <string name="browse_terms_of_service_and_privacy_policy">Разгледайте <i><u>Условията за ползване</u></i> и <i><u>Политиката за поверителност</u></i></string>
+    <string name="agree">Приемам</string>
+    <string name="tooltip_agree">Приемете общите условия.</string>
+
+    <!-- Onboarding screen -->
+    <string name="skip">Пропусни</string>
+    <string name="back">Назад</string>
+    <string name="next">Напред</string>
+    <string name="onboarding_theme_title">Изберете своя стил</string>
+    <string name="onboarding_theme_description">Изберете темата, която ви подхожда най-добре.</string>
+    <string name="onboarding_theme_follow_system_title">Следвай системата</string>
+    <string name="onboarding_theme_follow_system_description">Автоматично съответства на настройките на устройството ви.</string>
+    <string name="onboarding_theme_light_title">Светла тема</string>
+    <string name="onboarding_theme_light_description">Ярки цветове с максимален контраст.</string>
+    <string name="onboarding_theme_dark_title">Тъмна тема</string>
+    <string name="onboarding_theme_dark_description">Перфектна за среда с ниска осветеност.</string>
+    <string name="onboarding_start_title">Откъде да започнем?</string>
+    <string name="onboarding_start_description">Изберете първия екран, който ще виждате, когато отворите приложението.</string>
+    <string name="onboarding_start_scan_description">Отваряйте директно скенера, за да насочите и сканирате мигновено.</string>
+    <string name="onboarding_start_create_description">Преминете към създаването, за да изработвате нови кодове веднага.</string>
+    <string name="onboarding_start_history_description">Преглеждайте запазените си сканирания веднага щом приложението се стартира.</string>
+    <string name="bottom_navigation_labels_description">Решете как да се показват етикетите в долната навигационна лента.</string>
+    <string name="onboarding_labels_all">Показвай етикети за всеки раздел.</string>
+    <string name="onboarding_labels_selected">Показвай само етикета на избрания раздел.</string>
+    <string name="onboarding_labels_hidden">Скрий всички етикети за минималистична визия.</string>
+    <string name="privacy_icon">Икона за поверителност</string>
+    <string name="onboarding_data_title">Контролирайте данните си</string>
+    <string name="onboarding_data_subtitle">Вие решавате какво събираме. Можете да го промените по всяко време в Настройки.</string>
+    <string name="onboarding_data_toggle">Използване и диагностика</string>
+    <string name="onboarding_data_active">Събирането на аналитични данни е включено.</string>
+    <string name="onboarding_data_inactive">Събирането на аналитични данни е изключено.</string>
+    <string name="onboarding_data_ads">Персонализирани реклами</string>
+    <string name="onboarding_data_ads_desc">Помогнете ни да показваме реклами, които са по-релевантни за вас.</string>
+    <string name="onboarding_data_ads_disabled">Ще виждате реклами, но може да са по-малко релевантни.</string>
+    <string name="privacy_policy_link">Политика за поверителност</string>
+    <string name="success_icon">Икона за успех</string>
+    <string name="onboarding_done_title">Всичко е готово!</string>
+    <string name="onboarding_done_subtitle">Вашите предпочитания са запазени. Насладете се на приложението.</string>
+    <string name="get_started_button">Започни</string>
+
+    <!-- Main screen -->
+    <string name="menu">Меню</string>
+
+    <!-- Bottom sheet drawer -->
+    <string name="settings">Настройки</string>
+    <string name="help_and_feedback">Помощ &amp; обратна връзка</string>
+    <string name="updates">Актуализации</string>
+    <string name="share">Споделяне</string>
+
+    <!-- Scanner tab screen -->
+    <string name="scan">Сканиране</string>
+    <string name="scan_image">Сканиране на изображение</string>
+    <string name="scan_barcode_from_image_not_found">Не беше открит баркод в това изображение.</string>
+    <string name="barcode_error_missing_extra">Не успяхме да отворим този баркод. Моля, опитайте да го сканирате отново.</string>
+    <string name="flash">Светкавица</string>
+
+    <!-- Scan Image screen -->
+    <string name="rotate_left">Завъртане наляво</string>
+    <string name="rotate_right">Завъртане надясно</string>
+    <string name="choose_another_image">Избор на друго изображение</string>
+
+    <!-- Create QR Code tab screen -->
+    <string name="create">Създаване</string>
+    <string name="qr_code">QR код</string>
+    <string name="content_from_clipboard">Съдържание от клипборда</string>
+    <string name="text">Текст</string>
+    <string name="url">URL</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="location">Местоположение</string>
+    <string name="contact_v_card">Контакт (VCard)</string>
+
+    <string name="more_qr_codes">Още QR кодове</string>
+    <string name="barcode">Баркод</string>
+    <string name="all_barcodes_codes">Баркодове и други 2D кодове</string>
+
+    <!-- Create QR screen -->
+    <string name="create_qr_code">Създаване на QR код</string>
+    <string name="otp">OTP</string>
+    <string name="contact_me_card">Контакт (MeCard)</string>
+    <string name="event">Събитие</string>
+    <string name="sms">SMS</string>
+    <string name="mms">MMS</string>
+
+    <!-- Create QR Code - Url screen -->
+    <string name="alternatively">Алтернативно:</string>
+    <string name="summary_alternatively_url">- Отворете приложението на браузъра си\n- Заредете уебсайт\n- Кликнете върху \"Споделяне\" от менюто\n- Изберете това приложение.</string>
+
+    <!-- Create QR Code - Wi-Fi screen -->
+    <string name="encryption">Шифроване</string>
+    <string name="network_name">Име на мрежата</string>
+    <string name="password">Парола</string>
+    <string name="hidden">Скрита</string>
+
+    <!-- Create QR Code - Location screen -->
+    <string name="latitude">Географска ширина</string>
+    <string name="longitude">Географска дължина</string>
+    <string name="altitude">Надморска височина (по избор)</string>
+
+    <!-- Create QR Code - Contact (VCard) screen -->
+    <string name="contacts">Контакти</string>
+    <string name="first_name">Име</string>
+    <string name="last_name">Фамилия</string>
+    <string name="organization">Организация</string>
+    <string name="job">Длъжност</string>
+    <string name="email">Имейл</string>
+    <string name="phone">Телефон</string>
+    <string name="fax">Факс</string>
+    <string name="website">Уебсайт</string>
+    <string name="summary_alternatively_contact">- Отворете приложението си за контакти\n- Отворете съществуващ контакт или създайте нов\n- Кликнете върху \"Споделяне\" от менюто\n- Изберете това приложение</string>
+
+    <!-- Create QR Code - OTP screen -->
+    <string name="type">Тип</string>
+    <string name="algorithm">Алгоритъм</string>
+    <string name="issuer">Издател</string>
+    <string name="account">Акаунт</string>
+    <string name="period">Период</string>
+    <string name="hint_counter">Брояч</string>
+    <string name="secret">Тайна</string>
+    <string name="random_secret">Случайна тайна</string>
+
+    <!-- Create QR Code - Event screen -->
+    <string name="title">Заглавие</string>
+    <string name="organizer">Организатор</string>
+    <string name="summary">Резюме</string>
+    <string name="start_date">Начална дата</string>
+    <string name="end_date">Крайна дата</string>
+
+    <!-- Create QR Code - MMS screen -->
+    <string name="hint_subject">Тема</string>
+
+    <!-- Create QR Code - Message fields -->
+    <string name="hint_message">Съобщение</string>
+
+    <!-- Create QR Code - Bitcoin screen -->
+    <string name="bitcoin">Bitcoin</string>
+    <string name="cryptocurrency">Криптовалута</string>
+    <string name="receiver_address">Адрес на получателя</string>
+    <string name="amount">Сума</string>
+    <string name="label">Етикет</string>
+
+    <!-- Create QR Code - Bookmark screen -->
+    <string name="bookmark">Отметка</string>
+
+    <!-- Create QR Code - App screen -->
+    <string name="app">Приложение</string>
+
+    <!-- QR Code Details screen -->
+    <string name="increase_brightness">Увеличаване на яркостта</string>
+    <string name="decrease_brightness">Намаляване на яркостта</string>
+    <string name="add_to_favorites">Добавяне в любими</string>
+    <string name="delete">Изтриване</string>
+    <string name="share_as_text">Споделяне като текст</string>
+    <string name="copy_to_clipboard">Копиране в клипборда</string>
+    <string name="save_as_text">Запазване като текст</string>
+    <string name="share_as_image">Споделяне като изображение</string>
+    <string name="save_as_image">Запазване като изображение</string>
+    <string name="print">Печат</string>
+
+    <!-- Create Bar Code - App screen -->
+    <string name="create_barcode">Създаване на баркод</string>
+    <string name="barcodes_2d">2D баркодове</string>
+    <string name="barcodes_1d">1D баркодове</string>
+
+    <!-- Special character hints -->
+    <string name="text_without_special_characters">Текст без специални символи</string>
+    <string name="text_in_upper_case_without_special_characters">Текст с главни букви без специални символи</string>
+
+    <!-- Generic digits hints -->
+    <string name="digits">Цифри</string>
+    <string name="seven_digits">7 цифри</string>
+    <string name="eleven_digits">11 цифри</string>
+    <string name="twelve_digits">12 цифри</string>
+    <string name="even_number_of_digits">Четен брой цифри</string>
+
+    <!-- History screen -->
+    <string name="history">История</string>
+    <string name="all">Всички</string>
+    <string name="favorites">Любими</string>
+    <string name="history_empty_message">Все още нямате запазени сканирания. Сканирайте или създайте код, за да го видите тук.</string>
+    <string name="export_your_history">Експортиране на вашата история</string>
+
+    <!-- Export History screen -->
+    <string name="export_history">Експортиране на историята</string>
+    <string name="export_as">Експортиране като</string>
+    <string name="file_name">Име на файла</string>
+    <string name="export">Експортиране</string>
+
+    <!-- Settings screen -->
+    <string name="notifications">Известия</string>
+    <string name="summary_settings_notifications_overview">Управление на известията на приложението</string>
+    <string name="display">Дисплей</string>
+    <string name="summary_settings_display_overview">Персонализирайте облика и усещането на приложението си</string>
+    <string name="scanner">Скенер</string>
+    <string name="summary_settings_scanner_overview">Регулирайте поведението на сканирането и реакцията на камерата</string>
+    <string name="summary_settings_history_overview">Контролирайте как се запазват сканиранията и управлявайте историята си</string>
+    <string name="security_and_privacy">Сигурност &amp; Поверителност</string>
+    <string name="summary_settings_security_privacy_overview">Управление на настройките ви за поверителност</string>
+    <string name="advanced">Разширени</string>
+    <string name="summary_settings_advanced_overview">Разгледайте още разширени настройки</string>
+    <string name="about">Относно</string>
+    <string name="summary_settings_about_overview">Научете повече за %1$s</string>
+
+    <!-- Display Settings screen -->
+    <string name="appearance">Облик</string>
+    <string name="theme">Тема</string>
+    <string name="follow_system">Следване на системния режим</string>
+    <string name="light_mode">Светъл режим</string>
+    <string name="dark_mode">Тъмен режим</string>
+    <string name="auto_battery_mode">Автоматичен тъмен режим при ниска батерия</string>
+    <string name="summary_preference_settings_theme">Изберете как изглежда приложението. Текущ: %1$s</string>
+    <string name="navigation">Навигация</string>
+    <string name="default_tab">Раздел по подразбиране</string>
+    <string name="summary_preference_settings_default_tab">Изберете първия екран, който виждате при стартиране. Текущ: %1$s</string>
+    <string name="bottom_navigation_bar_labels">Етикети на долната навигационна лента</string>
+    <string name="labeled">С етикети</string>
+    <string name="selected_variant">Избрани</string>
+    <string name="unlabeled">Без етикети</string>
+    <string name="summary_preference_settings_bottom_navigation_bar_labels">Контролирайте как се показват етикетите в долната лента. Текущ: %1$s</string>
+    <string name="inverse_colors">Инвертиране на цветовете</string>
+    <string name="summary_preference_settings_inverse_colors">Показване на кодове с бяло съдържание на тъмен фон &amp; в тъмен режим</string>
+    <string name="language">Език</string>
+    <string name="summary_preference_settings_language_value">Изберете езика на приложението. Текущ: %1$s</string>
+    <string name="summary_preference_settings_language">Променя езика, използван в приложението</string>
+
+    <!-- Scanner Settings screen -->
+    <string name="open_content_automatically">Автоматично отваряне на съдържанието на сканираните кодове</string>
+    <string name="summary_preference_settings_open_content_automatically">Може да отвори вредно съдържание</string>
+    <string name="summary_preference_settings_copy_to_clipboard">Копиране на сканираните баркодове в клипборда</string>
+    <string name="simple_auto_focus">Опростен режим на автоматично фокусиране</string>
+    <string name="summary_preference_settings_simple_auto_focus">Активирайте само ако имате проблеми с фокусирането.</string>
+    <string name="summary_preference_settings_enable_flash_on_start">Активиране на светкавицата при стартиране</string>
+    <string name="vibrate">Вибрация</string>
+    <string name="summary_preference_settings_vibrate">Вибрация при сканиране</string>
+    <string name="continuous_scanning">Непрекъснато сканиране</string>
+    <string name="summary_preference_settings_continuous_scanning">Запазване на сканиранията само в историята</string>
+    <string name="confirm_scans_manually">Ръчно потвърждаване на сканиранията</string>
+    <string name="summary_preference_settings_confirm_scans_manually">Избягвайте случайни сканирания.</string>
+    <string name="camera">Камера</string>
+    <string name="summary_preference_settings_camera">Изберете коя камера да се отваря, когато започнете да сканирате.</string>
+    <string name="front">Предна</string>
+    <string name="camera_back">Задна</string>
+    <string name="supported_formats">Поддържани формати</string>
+    <string name="summary_preference_settings_supported_formats">Изберете форматите на баркодове, които скенерът да търси.</string>
+
+    <!-- History Settings screen -->
+    <string name="save_scanned_barcodes_to_history">Запазване на сканираните баркодове в историята</string>
+    <string name="summary_preference_settings_save_scanned_barcodes">Съхранявайте всяко сканиране, за да можете да го прегледате по-късно</string>
+    <string name="save_created_barcodes_to_history">Запазване на създадените баркодове в историята</string>
+    <string name="summary_preference_settings_save_created_barcodes">Съхранявайте генерираните от вас кодове лесни за намиране</string>
+    <string name="do_not_save_duplicates">Без запазване на дубликати</string>
+    <string name="summary_preference_settings_do_not_save_duplicates">Избягване на дубликати в историята</string>
+    <string name="clear_history">Изчистване на историята</string>
+    <string name="summary_preference_settings_clear_history">Премахване на всички запазени сканирания от устройството</string>
+    <string name="summary_delete_history">Изтриване на историята?</string>
+
+    <!-- Security & Privacy Settings screen -->
+    <string name="privacy">Поверителност</string>
+    <string name="privacy_policy">Политика за поверителност</string>
+    <string name="summary_preference_settings_privacy_policy">Прегледайте политиката, която урежда начина на обработка на вашите данни</string>
+    <string name="terms_of_service">Условия за ползване</string>
+    <string name="summary_preference_settings_terms_of_service">Прегледайте условията, с които се съгласявате, когато използвате тази услуга</string>
+    <string name="code_of_conduct">Кодекс на поведение</string>
+    <string name="summary_preference_settings_code_of_conduct">Разберете правилата и насоките за поведение в рамките на услугата</string>
+    <string name="permissions">Разрешения</string>
+    <string name="summary_preference_settings_permissions">Управление на разрешенията, предоставени на услугата</string>
+    <string name="usage_and_diagnostics">Употреба и диагностика</string>
+    <string name="summary_preference_settings_usage_and_diagnostics">Споделяйте данни, за да помогнете за подобряване на изживяването в приложението</string>
+    <string name="summary_usage_and_diagnostics">Управлявайте как се събират данните за използване, анализите и предпочитанията за реклами.</string>
+    <string name="advanced_privacy_settings">Разширени настройки за поверителност</string>
+    <string name="personalized_ads">Персонализирани реклами</string>
+    <string name="summary_personalized_ads">Прегледайте формуляра за съгласие, за да обновите как се персонализират рекламите за вас.</string>
+    <string name="consent_update_failed">В момента не можем да актуализираме настройките ви за поверителност. Опитайте отново по-късно.</string>
+    <string name="learn_more">Научете повече</string>
+    <string name="consent_category_analytics_title">Анализи</string>
+    <string name="consent_analytics_storage_title">Данни за анализи</string>
+    <string name="consent_analytics_storage_description">Разрешете събирането на анонимни данни за използване, за да подобрите приложението.</string>
+    <string name="consent_category_advertising_title">Реклами</string>
+    <string name="consent_ad_storage_title">Съхранение на реклами</string>
+    <string name="consent_ad_storage_description">Разрешете съхраняването на идентификатори, свързани с реклами, на вашето устройство.</string>
+    <string name="consent_ad_user_data_title">Данни за потребители за реклами</string>
+    <string name="consent_ad_user_data_description">Разрешете споделянето на активност в приложението с рекламни партньори.</string>
+    <string name="consent_ad_personalization_title">Персонализация на реклами</string>
+    <string name="consent_ad_personalization_description">Разрешете рекламите да се персонализират според вашите предпочитания.</string>
+    <string name="legal">Правни</string>
+    <string name="legal_notices">Правни бележки</string>
+    <string name="summary_preference_settings_legal_notices">Преглед на правна информация за услугата</string>
+    <string name="license">Лиценз</string>
+
+    <!-- Permissions Settings screen -->
+    <string name="normal">Нормални</string>
+    <string name="access_network_state">Достъп до състоянието на мрежата [ACCESS_NETWORK_STATE]</string>
+    <string name="summary_preference_permissions_access_network_state">Позволява на приложението да проверява мрежовата свързаност и да извлича информация за Wi-Fi, включително състояние на активиране и имена на свързани Wi-Fi устройства.</string>
+    <string name="ad_id">Рекламен идентификатор [AD_ID]</string>
+    <string name="summary_preference_permissions_ad_id">Позволява на приложението да извлича и използва рекламния идентификатор, свързан с устройството на потребителя, като предоставя персонализирани реклами, измерва ефективността на рекламите и показва реклами на устройства с Android 13 или по-нова версия.</string>
+    <string name="billing">Таксуване [BILLING]</string>
+    <string name="summary_preference_permissions_billing">Позволява на приложението да използва библиотеката за таксуване на Google Play за обработка на покупки в приложението и дарения.</string>
+    <string name="check_license">Проверка на лиценз [CHECK_LICENSE]</string>
+    <string name="summary_preference_permissions_check_license">Позволява на приложението да проверява съответствието си с лицензионното споразумение и да налага лицензионни условия за защита на интелектуалната собственост.</string>
+    <string name="foreground_service">Услуга на преден план [FOREGROUND_SERVICE]</string>
+    <string name="summary_preference_permissions_foreground_service">Позволява на приложението да създава и използва услуги, които работят на преден план, като им дава приоритет пред други фонови процеси и подобрява производителността и надеждността.</string>
+    <string name="internet">Интернет [INTERNET]</string>
+    <string name="summary_preference_permissions_internet">Позволява на приложението да установи интернет връзка, за да изпраща доклади за грешки или да проверява за актуализации.</string>
+    <string name="vibrate_permission">Вибрация [VIBRATE]</string>
+    <string name="summary_preference_permissions_vibrate">Позволява на приложението да вибрира, когато се сканира QR код.</string>
+    <string name="change_wifi_state">Wi-Fi [CHANGE_WIFI_STATE]</string>
+    <string name="summary_preference_permissions_change_wifi_state">Позволява на приложението да се свързва с Wi-Fi мрежи чрез сканиране на QR кодове.</string>
+    <string name="runtime">По време на изпълнение</string>
+    <string name="post_notifications">Публикуване на известия [POST_NOTIFICATIONS]</string>
+    <string name="summary_preference_permissions_post_notifications">Позволява на приложението да показва известия на устройства с Android 13 или по-нова версия.</string>
+    <string name="camera_permission">Камера [CAMERA]</string>
+    <string name="summary_preference_permissions_camera">Google Code Scanner обработва заснемането на QR и баркодове, без да споделя видео емисията от камерата с приложението.</string>
+    <string name="read_contacts">Четене на контакти [READ_CONTACTS]</string>
+    <string name="summary_preference_permissions_read_contacts">Позволява на приложението да създаде QR код от контакт във вашия списък с контакти.</string>
+    <string name="read_storage">Четене на хранилище [READ_EXTERNAL_STORAGE]</string>
+    <string name="summary_preference_permissions_read_storage">Позволява на приложението достъп до вашето хранилище, за да можете да запазите своя QR код или баркод като текст или изображение.</string>
+    <string name="read_images">Четене на изображения [READ_IMAGES]</string>
+    <string name="summary_preference_permissions_read_images">Позволява на приложението да чете изображения от вашето устройство, за да можете да ги сканирате за QR кодове и баркодове на устройства с Android 13 или по-нова версия.</string>
+    <string name="write_storage">Запис в хранилището [WRITE_EXTERNAL_STORAGE]</string>
+    <string name="summary_preference_permissions_write_storage">Позволява на приложението да записва във вашето хранилище, за да можете да запазвате файлове, като снимки, видеоклипове и документи.</string>
+    <string name="special">Специални</string>
+    <string name="access_notification_policy">Достъп до политиката за известия [ACCESS_NOTIFICATION_POLICY]</string>
+    <string name="summary_preference_permissions_access_notification_policy">Позволява на приложението достъп и промяна на политиката за известия на устройството, като контролира как и кога се показват известия на потребителя и предоставя персонализирани функции за управление на известията.</string>
+
+    <!-- Advanced Settings screen -->
+    <string name="search_engines">Търсачки</string>
+    <string name="summary_preference_settings_search_engines">Изберете търсачка за търсене в интернет</string>
+    <string name="none">Няма</string>
+    <string name="ask_every_time">Питай всеки път</string>
+    <string name="error_reporting">Докладване на грешки</string>
+    <string name="bug_report">Доклад за грешка</string>
+    <string name="summary_preference_settings_bug_report">Изпращайте доклади за грешки и заявки за функции към страницата с проблеми в GitHub хранилището на приложението</string>
+    <string name="cache_management">Управление на кеша</string>
+    <string name="clear_cache">Изчистване на кеша</string>
+    <string name="summary_preference_settings_cache_management">Изчистване на временните данни на приложението</string>
+
+    <!-- About Settings screen -->
+    <string name="app_info">Информация за приложението</string>
+    <string name="application_build_version">Версия на компилация на приложението</string>
+    <string name="open_source_licenses">Лицензи с отворен код</string>
+    <string name="summary_preference_settings_open_source_licenses">Преглед на лицензите за библиотеките, които използваме</string>
+    <string name="device_info">Информация за устройството</string>
+    <string name="app_build">Компилация на приложението: Release\n%1$s\n%2$s\n%3$s\n%4$s\n%5$s</string>
+    <string name="manufacturer">Производител:</string>
+    <string name="device_model">Модел на устройството:</string>
+    <string name="android_version">Версия на Android:</string>
+    <string name="api_level">Ниво на API:</string>
+
+    <!-- Help screen -->
+    <string name="help">Помощ</string>
+    <string name="view_in_google_play">Преглед в Google Play Store</string>
+    <string name="beta_program">Бета програма</string>
+    <string name="faq">Често задавани въпроси</string>
+    <string name="question_1">Какво е QR &amp; Bar Code Scanner Plus?</string>
+    <string name="summary_preference_faq_1">QR &amp; Bar Code Scanner Plus е безплатно приложение, което ви позволява да сканирате и генерирате QR кодове. То може да сканира всички често срещани формати на баркодове, включително QR, Data Matrix, Aztec, UPC, EAN и много други.</string>
+    <string name="question_2">Какви са предимствата от използването на QR &amp; Bar Code Scanner Plus?</string>
+    <string name="summary_preference_faq_2">QR &amp; Bar Code Scanner Plus е мощно, универсално и безплатно приложение, което може да сканира всички често срещани формати на баркодове, да използва фенерче за сканиране на тъмно, да увеличава мащаба за четене на баркодове от големи разстояния, да се свързва с Wi-Fi, да генерира QR кодове от текст, контакти, приложения, отметки и клипборд и има прост и интуитивен интерфейс.</string>
+    <string name="question_3">Какви са системните изисквания за QR &amp; Bar Code Scanner Plus?</string>
+    <string name="summary_preference_faq_3">QR &amp; Bar Code Scanner Plus е съвместим с всички устройства с Android 8.0 (Oreo) или по-нова версия.</string>
+    <string name="question_4">Как да сканирам QR код с QR &amp; Bar Code Scanner Plus?</string>
+    <string name="summary_preference_faq_4">За да сканирате QR код с QR &amp; Bar Code Scanner Plus, просто отворете приложението и насочете камерата на телефона си към QR кода. Приложението автоматично ще сканира кода и ще покаже резултатите.</string>
+    <string name="question_5"> Как да създам QR код с QR &amp; Bar Code Scanner Plus?</string>
+    <string name="summary_preference_faq_5">За да създадете QR код с QR &amp; Bar Code Scanner Plus, отворете приложението и отидете в менюто „Създаване“. Изберете типа QR код или баркод, който желаете, въведете данните, които искате да включите в QR кода, и докоснете бутона „Създаване“. След това приложението ще генерира QR код, който можете да запазите или споделите.</string>
+    <string name="question_6">Как да променя темата на QR &amp; Bar Code Scanner Plus?</string>
+    <string name="summary_preference_faq_6">Темата на QR &amp; Bar Code Scanner Plus може да бъде променена, като отидете в настройките на приложението и изберете желаната тема.</string>
+    <string name="question_7">Как да докладвам за грешка?</string>
+    <string name="summary_preference_faq_7">Ако откриете грешка в QR &amp; Bar Code Scanner Plus, можете да я докладвате, като отидете на страницата на приложението в GitHub и създадете нов проблем.</string>
+    <string name="question_8">Безопасно ли е да се използва QR &amp; Bar Code Scanner Plus?</string>
+    <string name="summary_preference_faq_8">QR &amp; Bar Code Scanner Plus е безопасно приложение за използване. Приложението събира само регистрационни файлове за грешки чрез Firebase Crashlytics и Firebase Analytics, които могат да бъдат изключени.</string>
+    <string name="question_9">Как да се свържа с разработчика на приложението?</string>
+    <string name="summary_preference_faq_9">Ако имате въпроси или проблеми с приложението, можете да се свържете с разработчика чрез страницата „Помощ &amp; обратна връзка“ на приложението.</string>
+    <string name="contact_support_title">Свържете се с поддръжката</string>
+    <string name="contact_support_description">Споделете подробности, за да получите помощ за постигане на целта си</string>
+    <string name="send_feedback">Изпращане на обратна връзка</string>
+    <string name="contact_support_email_subject">Заявка за поддръжка за %1$s</string>
+    <string name="contact_support_email_body">Здравейте,\n\nНуждая се от помощ с QR &amp; Bar Code Scanner Plus.\n\nБлагодаря!</string>
+    <string name="version_info">Информация за версията</string>
+    <string name="version">Версия %1$s</string>
+    <string name="faq_state_collapsed">Свито</string>
+    <string name="faq_state_expanded">Разгънато</string>
+
+    <!-- Help &amp; Support -->
+    <string name="support_link_unavailable">Няма налични имейл приложения за обработка на тази заявка.</string>
+
+    <!-- Support Screen -->
+    <string name="support_the_developer">Подкрепете разработчика</string>
+    <string name="paid_support">Платена поддръжка</string>
+    <string name="summary_donations">Изберете сума за еднократно дарение в подкрепа на бъдещото развитие.</string>
+    <string name="non_paid_support">Безплатна поддръжка</string>
+    <string name="web_ad">Посетете нашата страница за поддръжка</string>
+    <string name="support_purchase_thank_you">Благодарим ви много, че подкрепяте приложението! 🎉</string>
+    <string name="support_purchase_restored">Вашата подкрепа е възстановена.</string>
+    <string name="support_purchase_revoked">Вашата покупка за поддръжка беше отменена.</string>
+    <string name="support_purchase_error">Нещо се обърка. Моля, опитайте отново скоро.</string>
+
+    <!-- Advertisement -->
+    <string name="ad_attribution">Реклама</string>
+
+    <!-- Sharing -->
+    <string name="share_subject">Опитайте сега!!!</string>
+    <string name="share_using">Споделяне чрез…</string>
+
+    <!-- Save barcode screen -->
+    <string name="save_as">Запазване като</string>
+    <string name="save">Запазване</string>
+
+    <!-- Dialogs -->
+    <string name="confirm">Потвърждаване</string>
+    <string name="error">Грешка</string>
+    <string name="something_went_wrong">Нещо се обърка</string>
+    <string name="dialog_delete">Изтриване?</string>
+    <string name="edit_name">Редактиране на името</string>
+    <string name="require_restart">Изисква се рестартиране!</string>
+    <string name="summary_require_restart">За да влезе в сила, моля, рестартирайте приложението!</string>
+
+    <!-- QR Code Details screen -->
+    <string name="add_to_calendar">Добавяне в календара</string>
+    <string name="add_to_contacts">Добавяне в контакти</string>
+    <string name="call" tools:ignore="StringFormatCount">Обаждане до %s</string>
+    <string name="send_sms_mms_to">Изпращане на SMS/MMS до %s</string>
+    <string name="email_to">Имейл до %s</string>
+    <string name="show_location">Показване на местоположението</string>
+    <string name="connect_to_wifi">Свързване с Wi-Fi</string>
+    <string name="open_wifi_settings">Отваряне на настройките за Wi-Fi</string>
+    <string name="copy_network_name">Копиране на името на мрежата</string>
+    <string name="copy_network_password">Копиране на паролата на мрежата</string>
+    <string name="open_app">Отваряне на приложението</string>
+    <string name="open_in_market">Отваряне в магазина</string>
+    <string name="open_in_youtube">Отваряне в Youtube</string>
+    <string name="save_to_bookmark">Запазване в отметки</string>
+    <string name="open_link">Отваряне на връзката</string>
+    <string name="open_in_other_app">Отваряне в друго приложение</string>
+    <string name="show_password">Показване на паролата</string>
+    <string name="search_on_the_web">Търсене в интернет</string>
+    <string name="connecting">Свързване…</string>
+    <string name="tooltip_view_code">Преглед на кода</string>
+
+    <!-- QR Code Details - OTP -->
+    <string name="unable_to_generate_password">Неуспешно генериране на парола</string>
+    <string name="error_missing_otp_data">Не могат да се покажат подробностите за OTP.</string>
+    <string name="counter">Брояч: %s</string>
+    <string name="timer_left">Остават %1$s:%2$s</string>
+    <string name="refresh">Опресняване</string>
+    <string name="tooltip_generate_new_secret">Генериране на нова тайна</string>
+
+    <!-- Barcode schema labels -->
+    <string name="youtube_url">URL адрес в Youtube</string>
+    <string name="barcode_schema_boarding_pass">Бордна карта</string>
+
+    <!-- Snackbars -->
+    <string name="saved">Запазено</string>
+    <string name="snack_unable_to_open_google_play_store">Неуспешно отваряне на Google Play Store.</string>
+    <string name="snack_copied_to_clipboard">Копирано в клипборда! 📋</string>
+    <string name="snack_saved_to_downloads">Запазено в „Изтегляния“!</string>
+    <string name="snack_saved_to_gallery">Запазено в галерията</string>
+    <string name="snack_no_app_found">Не е намерено приложение за това действие. Моля, инсталирайте съвместимо приложение.</string>
+    <string name="snack_feedback">Благодарим ви за оценката! ❤️</string>
+</resources>

@@ -1,0 +1,59 @@
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <me.zhanghai.android.fastscroll.FastScrollNestedScrollView
+        android:id="@+id/scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.google.android.material.textview.MaterialTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/default_margin_big"
+                android:layout_marginTop="8dp"
+                android:text="@string/save_as"
+                android:textColor="?attr/colorSecondary"
+                android:textSize="@dimen/default_text_size_extra_small" />
+
+            <androidx.appcompat.widget.AppCompatSpinner
+                android:id="@+id/spinner_save_as"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="14dp"
+                android:layout_marginTop="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/button_save"
+                style="@style/Widget.Material3.Button.ElevatedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/default_margin_big"
+                android:layout_marginTop="@dimen/default_margin_very_big"
+                android:text="@string/save"
+                android:tooltipText="@string/save_as_image"
+                tools:targetApi="26" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+    </me.zhanghai.android.fastscroll.FastScrollNestedScrollView>
+
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/progress_bar_loading"
+        style="@style/Widget.Material3Expressive.LinearProgressIndicator.Wavy"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:indeterminate="true"
+        android:visibility="gone"
+        app:trackCornerRadius="4dp"
+        app:trackThickness="8dp"
+        app:waveAmplitude="6dp"
+        app:wavelength="48dp" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
