@@ -80,10 +80,10 @@
                 android:resource="@xml/shortcuts" />
         </activity>
         <activity
-            android:name="com.d4rk.qrcodescanner.plus.ui.screens.help.HelpActivity"
+            android:name="com.abdullahs.qrscanifier.app.ui.screens.help.HelpActivity"
             android:exported="false"
             android:label="@string/help"
-            android:parentActivityName="com.d4rk.qrcodescanner.plus.ui.screens.help.HelpActivity" />
+            android:parentActivityName="com.abdullahs.qrscanifier.app.ui.screens.help.HelpActivity" />
         <activity
             android:name=".ui.screens.support.SupportActivity"
             android:exported="false"

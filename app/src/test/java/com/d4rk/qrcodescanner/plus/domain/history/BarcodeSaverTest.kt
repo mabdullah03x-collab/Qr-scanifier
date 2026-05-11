@@ -1,4 +1,4 @@
-package com.d4rk.qrcodescanner.plus.domain.history
+package com.abdullahs.qrscanifier.app.domain.history
 
 import android.content.ContentValues
 import android.content.Context
@@ -8,7 +8,7 @@ import android.os.Build
 import android.os.ParcelFileDescriptor
 import android.provider.MediaStore
 import androidx.test.core.app.ApplicationProvider
-import com.d4rk.qrcodescanner.plus.model.ExportBarcode
+import com.abdullahs.qrscanifier.app.model.ExportBarcode
 import com.google.common.truth.Truth.assertThat
 import com.google.zxing.BarcodeFormat
 import kotlinx.coroutines.ExperimentalCoroutinesApi

@@ -1,0 +1,176 @@
+package com.abdullahs.qrscanifier.app.ui.screens.create.qr
+
+import android.content.Context
+import android.content.Intent
+import android.os.Bundle
+import com.abdullahs.qrscanifier.app.R
+import com.abdullahs.qrscanifier.app.databinding.ActivityCreateQrCodeAllBinding
+import com.abdullahs.qrscanifier.app.model.schema.BarcodeSchema
+import com.abdullahs.qrscanifier.app.ui.components.navigation.BaseActivity
+import com.abdullahs.qrscanifier.app.ui.components.preferences.PreferenceLayoutEntry
+import com.abdullahs.qrscanifier.app.ui.components.preferences.PreferenceListItem
+import com.abdullahs.qrscanifier.app.ui.screens.create.CreateAllPreferenceListController
+import com.abdullahs.qrscanifier.app.ui.screens.create.CreateBarcodeActivity
+import com.abdullahs.qrscanifier.app.utils.helpers.EdgeToEdgeHelper
+import com.google.android.gms.ads.MobileAds
+import com.google.zxing.BarcodeFormat
+
+class CreateQrCodeAllActivity : BaseActivity() {
+    companion object {
+        fun start(context: Context) {
+            val intent = Intent(context, CreateQrCodeAllActivity::class.java)
+            context.startActivity(intent)
+        }
+    }
+
+    private lateinit var binding: ActivityCreateQrCodeAllBinding
+    private lateinit var preferenceListController: CreateAllPreferenceListController<QrAction>
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        binding = ActivityCreateQrCodeAllBinding.inflate(layoutInflater)
+        EdgeToEdgeHelper.applyEdgeToEdge(window = window, view = binding.root)
+        setContentView(binding.root)
+        MobileAds.initialize(this)
+        preferenceListController = CreateAllPreferenceListController(
+            context = this,
+            recyclerView = binding.preferenceList,
+            preferencesXmlRes = R.xml.preferences_create_qr_all,
+            mapActionEntry = ::mapActionEntry,
+            onActionSelected = ::handleAction,
+        )
+        preferenceListController.initialize()
+    }
+
+    private fun mapActionEntry(entry: PreferenceLayoutEntry.Action): PreferenceListItem.Action<QrAction>? {
+        val action = when (entry.key) {
+            "text" -> QrAction.Text
+            "url" -> QrAction.Url
+            "wifi" -> QrAction.Wifi
+            "location" -> QrAction.Location
+            "otp" -> QrAction.Otp
+            "contact_vcard" -> QrAction.ContactVcard
+            "contact_mecard" -> QrAction.ContactMecard
+            "event" -> QrAction.Event
+            "phone" -> QrAction.Phone
+            "email" -> QrAction.Email
+            "sms" -> QrAction.Sms
+            "mms" -> QrAction.Mms
+            "cryptocurrency" -> QrAction.Cryptocurrency
+            "bookmark" -> QrAction.Bookmark
+            "app" -> QrAction.App
+            else -> null
+        } ?: return null
+
+        return PreferenceListItem.Action(
+            action = action,
+            titleRes = entry.titleRes,
+            summaryRes = entry.summaryRes,
+            iconRes = entry.iconRes,
+            widgetLayoutRes = entry.widgetLayoutRes
+        )
+    }
+
+    private fun handleAction(action: QrAction) {
+        when (action) {
+            QrAction.Text -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.OTHER
+            )
+
+            QrAction.Url -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.URL
+            )
+
+            QrAction.Wifi -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.WIFI
+            )
+
+            QrAction.Location -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.GEO
+            )
+
+            QrAction.Otp -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.OTP_AUTH
+            )
+
+            QrAction.ContactVcard -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.VCARD
+            )
+
+            QrAction.ContactMecard -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.MECARD
+            )
+
+            QrAction.Event -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.VEVENT
+            )
+
+            QrAction.Phone -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.PHONE
+            )
+
+            QrAction.Email -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.EMAIL
+            )
+
+            QrAction.Sms -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.SMS
+            )
+
+            QrAction.Mms -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.MMS
+            )
+
+            QrAction.Cryptocurrency -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.CRYPTOCURRENCY
+            )
+
+            QrAction.Bookmark -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.BOOKMARK
+            )
+
+            QrAction.App -> CreateBarcodeActivity.start(
+                this,
+                BarcodeFormat.QR_CODE,
+                BarcodeSchema.APP
+            )
+        }
+    }
+
+    private enum class QrAction {
+        Text, Url, Wifi, Location, Otp, ContactVcard, ContactMecard, Event, Phone, Email, Sms, Mms, Cryptocurrency, Bookmark, App
+    }
+
+    override fun onDestroy() {
+        preferenceListController.destroy()
+        super.onDestroy()
+    }
+}

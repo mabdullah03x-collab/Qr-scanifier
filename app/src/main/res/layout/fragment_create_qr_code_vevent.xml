@@ -59,7 +59,7 @@
             android:maxLines="1" />
     </com.google.android.material.textfield.TextInputLayout>
 
-    <com.d4rk.qrcodescanner.plus.ui.components.views.DateTimePickerButton
+    <com.abdullahs.qrscanifier.app.ui.components.views.DateTimePickerButton
         android:id="@+id/button_date_time_start"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -67,7 +67,7 @@
         android:paddingHorizontal="4dp"
         app:hint="@string/start_date" />
 
-    <com.d4rk.qrcodescanner.plus.ui.components.views.DateTimePickerButton
+    <com.abdullahs.qrscanifier.app.ui.components.views.DateTimePickerButton
         android:id="@+id/button_date_time_end"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

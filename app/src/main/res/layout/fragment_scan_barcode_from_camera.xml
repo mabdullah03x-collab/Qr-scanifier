@@ -20,7 +20,7 @@
             android:keepScreenOn="true"
             app:implementationMode="compatible" />
 
-        <com.d4rk.qrcodescanner.plus.ui.components.views.BarcodeOverlayView
+        <com.abdullahs.qrscanifier.app.ui.components.views.BarcodeOverlayView
             android:id="@+id/barcode_overlay"
             android:layout_width="match_parent"
             android:layout_height="match_parent"

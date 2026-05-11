@@ -24,7 +24,7 @@
                 android:layout_marginBottom="@dimen/default_margin"
                 android:padding="12dp">
 
-                <com.d4rk.qrcodescanner.plus.ui.components.views.SquareImageView
+                <com.abdullahs.qrscanifier.app.ui.components.views.SquareImageView
                     android:id="@+id/image_view_barcode"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"

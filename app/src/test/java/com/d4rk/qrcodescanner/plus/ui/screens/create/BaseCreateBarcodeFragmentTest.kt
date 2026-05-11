@@ -1,13 +1,13 @@
-package com.d4rk.qrcodescanner.plus.ui.screens.create
+package com.abdullahs.qrscanifier.app.ui.screens.create
 
 import android.content.Context
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import com.d4rk.qrcodescanner.plus.model.Contact
-import com.d4rk.qrcodescanner.plus.model.schema.BarcodeSchema
-import com.d4rk.qrcodescanner.plus.model.schema.Schema
+import com.abdullahs.qrscanifier.app.model.Contact
+import com.abdullahs.qrscanifier.app.model.schema.BarcodeSchema
+import com.abdullahs.qrscanifier.app.model.schema.Schema
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -36,7 +36,7 @@ class BaseCreateBarcodeFragmentTest {
 
         val schema = fragment.getBarcodeSchema()
 
-        assertThat(schema).isInstanceOf(com.d4rk.qrcodescanner.plus.model.schema.Other::class.java)
+        assertThat(schema).isInstanceOf(com.abdullahs.qrscanifier.app.model.schema.Other::class.java)
         assertThat(schema.schema).isEqualTo(BarcodeSchema.OTHER)
         assertThat(schema.toBarcodeText()).isEmpty()
     }

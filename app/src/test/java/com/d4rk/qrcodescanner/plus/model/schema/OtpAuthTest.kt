@@ -1,4 +1,4 @@
-package com.d4rk.qrcodescanner.plus.model.schema
+package com.abdullahs.qrscanifier.app.model.schema
 
 import android.net.Uri
 import com.google.common.truth.Truth.assertThat

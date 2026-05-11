@@ -1,8 +1,8 @@
-package com.d4rk.qrcodescanner.plus.domain.barcode
+package com.abdullahs.qrscanifier.app.domain.barcode
 
 import android.graphics.Bitmap
-import com.d4rk.qrcodescanner.plus.model.Barcode
-import com.d4rk.qrcodescanner.plus.model.schema.BarcodeSchema
+import com.abdullahs.qrscanifier.app.model.Barcode
+import com.abdullahs.qrscanifier.app.model.schema.BarcodeSchema
 import com.google.common.truth.Truth.assertThat
 import com.google.zxing.BarcodeFormat
 import com.google.zxing.EncodeHintType

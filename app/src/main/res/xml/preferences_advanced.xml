@@ -5,8 +5,8 @@
             app:summary="@string/summary_preference_settings_search_engines"
             app:title="@string/search_engines">
             <intent
-                android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.settings.search.ChooseSearchEngineActivity"
-                android:targetPackage="com.d4rk.qrcodescanner.plus" />
+                android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.settings.search.ChooseSearchEngineActivity"
+                android:targetPackage="com.abdullahs.qrscanifier.app" />
         </androidx.preference.Preference>
     </androidx.preference.PreferenceCategory>
 
@@ -16,7 +16,7 @@
             app:title="@string/bug_report">
             <intent
                 android:action="android.intent.action.VIEW"
-                android:data="https://github.com/MihaiCristianCondrea/QR-Bar-Code-Scanner-for-Android/issues/new" />
+                android:data="https://github.com/mabdullah03x-collab/Qr-scanifier/issues/new" />
         </androidx.preference.Preference>
     </androidx.preference.PreferenceCategory>
 

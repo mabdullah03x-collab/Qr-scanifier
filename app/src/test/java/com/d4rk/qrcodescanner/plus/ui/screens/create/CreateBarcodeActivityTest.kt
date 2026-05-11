@@ -1,4 +1,4 @@
-package com.d4rk.qrcodescanner.plus.ui.screens.create
+package com.abdullahs.qrscanifier.app.ui.screens.create
 
 import android.content.Context
 import android.content.Intent
@@ -8,8 +8,8 @@ import android.os.Build
 import android.provider.ContactsContract
 import androidx.appcompat.view.menu.MenuBuilder
 import androidx.test.core.app.ApplicationProvider
-import com.d4rk.qrcodescanner.plus.R
-import com.d4rk.qrcodescanner.plus.model.schema.BarcodeSchema
+import com.abdullahs.qrscanifier.app.R
+import com.abdullahs.qrscanifier.app.model.schema.BarcodeSchema
 import com.google.common.truth.Truth.assertThat
 import com.google.zxing.BarcodeFormat
 import io.mockk.mockk
@@ -25,7 +25,7 @@ import org.robolectric.annotation.LooperMode
 @Config(sdk = [Build.VERSION_CODES.UPSIDE_DOWN_CAKE])
 @LooperMode(LooperMode.Mode.PAUSED)
 class CreateBarcodeActivityTest {
-    private val permissionsHelper = mockk<com.d4rk.qrcodescanner.plus.utils.helpers.PermissionsHelper>()
+    private val permissionsHelper = mockk<com.abdullahs.qrscanifier.app.utils.helpers.PermissionsHelper>()
 
     @Test
     fun `onCreateOptionsMenu inflates phone specific menu`() {

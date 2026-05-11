@@ -1,14 +1,14 @@
-package com.d4rk.qrcodescanner.plus.ui.screens.create
+package com.abdullahs.qrscanifier.app.ui.screens.create
 
 import android.content.Context
 import android.view.LayoutInflater
 import android.widget.FrameLayout
 import androidx.recyclerview.widget.RecyclerView
 import androidx.test.core.app.ApplicationProvider
-import com.d4rk.qrcodescanner.plus.R
-import com.d4rk.qrcodescanner.plus.ads.placement.NativeAdPlacementController
-import com.d4rk.qrcodescanner.plus.databinding.FragmentCreateBarcodeBinding
-import com.d4rk.qrcodescanner.plus.ui.components.preferences.PreferenceListItem
+import com.abdullahs.qrscanifier.app.R
+import com.abdullahs.qrscanifier.app.ads.placement.NativeAdPlacementController
+import com.abdullahs.qrscanifier.app.databinding.FragmentCreateBarcodeBinding
+import com.abdullahs.qrscanifier.app.ui.components.preferences.PreferenceListItem
 import com.google.common.truth.Truth.assertThat
 import io.mockk.unmockkAll
 import org.junit.After

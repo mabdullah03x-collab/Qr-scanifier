@@ -15,13 +15,13 @@ plugins {
 }
 android {
     compileSdk = 36
-    namespace = "com.d4rk.qrcodescanner.plus"
+    namespace = "com.abdullahs.qrscanifier.app"
     defaultConfig {
-        applicationId = "com.d4rk.qrcodescanner.plus"
+        applicationId = "com.abdullahs.qrscanifier.app"
         minSdk = 23
         targetSdk = 36
-        versionCode = 44
-        versionName = "4.0.0"
+        versionCode = 1
+        versionName = "0.9.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         @Suppress("UnstableApiUsage")
         androidResources.localeFilters += listOf(
@@ -106,6 +106,7 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile(name = "proguard-android-optimize.txt"), "proguard-rules.pro")
+            testProguardFiles("proguard-rules.pro")
         }
     }
 

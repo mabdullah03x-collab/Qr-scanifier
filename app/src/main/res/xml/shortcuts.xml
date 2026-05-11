@@ -8,8 +8,8 @@
         tools:targetApi="25">
         <intent
             android:action=".SCAN_FROM_CAMERA"
-            android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.main.MainActivity"
-            android:targetPackage="com.d4rk.qrcodescanner.plus" />
+            android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.main.MainActivity"
+            android:targetPackage="com.abdullahs.qrscanifier.app" />
     </shortcut>
     <shortcut
         android:enabled="true"
@@ -19,8 +19,8 @@
         tools:targetApi="25">
         <intent
             android:action=".SCAN_FROM_FILE"
-            android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.scan.file.ScanBarcodeFromFileActivity"
-            android:targetPackage="com.d4rk.qrcodescanner.plus" />
+            android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.scan.file.ScanBarcodeFromFileActivity"
+            android:targetPackage="com.abdullahs.qrscanifier.app" />
     </shortcut>
     <shortcut
         android:enabled="true"
@@ -30,8 +30,8 @@
         tools:targetApi="25">
         <intent
             android:action=".CREATE_BARCODE"
-            android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.main.MainActivity"
-            android:targetPackage="com.d4rk.qrcodescanner.plus" />
+            android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.main.MainActivity"
+            android:targetPackage="com.abdullahs.qrscanifier.app" />
     </shortcut>
     <shortcut
         android:enabled="true"
@@ -41,7 +41,7 @@
         tools:targetApi="25">
         <intent
             android:action=".HISTORY"
-            android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.main.MainActivity"
-            android:targetPackage="com.d4rk.qrcodescanner.plus" />
+            android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.main.MainActivity"
+            android:targetPackage="com.abdullahs.qrscanifier.app" />
     </shortcut>
 </shortcuts>

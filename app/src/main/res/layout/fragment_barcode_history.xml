@@ -24,7 +24,7 @@
             android:textAlignment="center"
             android:textAppearance="@style/TextAppearance.Material3.TitleMedium" />
 
-        <com.d4rk.qrcodescanner.plus.ads.views.NativeAdBannerView
+        <com.abdullahs.qrscanifier.app.ads.views.NativeAdBannerView
             android:id="@+id/empty_history_ad_view"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

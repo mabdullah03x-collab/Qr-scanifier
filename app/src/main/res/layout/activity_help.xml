@@ -42,7 +42,7 @@
                     android:orientation="vertical" />
             </com.google.android.material.card.MaterialCardView>
 
-            <com.d4rk.qrcodescanner.plus.ads.views.NativeAdBannerView
+            <com.abdullahs.qrscanifier.app.ads.views.NativeAdBannerView
                 android:id="@+id/faq_native_ad"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

@@ -1,11 +1,11 @@
-package com.d4rk.qrcodescanner.plus.ui.screens.create
+package com.abdullahs.qrscanifier.app.ui.screens.create
 
 import android.content.ContentResolver
 import android.net.Uri
-import com.d4rk.qrcodescanner.plus.domain.history.BarcodeDatabase
-import com.d4rk.qrcodescanner.plus.domain.settings.Settings
-import com.d4rk.qrcodescanner.plus.model.Barcode
-import com.d4rk.qrcodescanner.plus.model.schema.BarcodeSchema
+import com.abdullahs.qrscanifier.app.domain.history.BarcodeDatabase
+import com.abdullahs.qrscanifier.app.domain.settings.Settings
+import com.abdullahs.qrscanifier.app.model.Barcode
+import com.abdullahs.qrscanifier.app.model.schema.BarcodeSchema
 import com.google.zxing.BarcodeFormat
 import io.mockk.clearAllMocks
 import io.mockk.every
@@ -32,7 +32,7 @@ class CreateBarcodeViewModelTest {
 
     @Before
     fun setUp() {
-        mockkStatic("com.d4rk.qrcodescanner.plus.domain.history.BarcodeDatabaseKt")
+        mockkStatic("com.abdullahs.qrscanifier.app.domain.history.BarcodeDatabaseKt")
     }
 
     @After

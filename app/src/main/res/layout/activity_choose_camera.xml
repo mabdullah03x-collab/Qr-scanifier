@@ -14,13 +14,13 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <com.d4rk.qrcodescanner.plus.ui.components.views.SettingsRadioButton
+            <com.abdullahs.qrscanifier.app.ui.components.views.SettingsRadioButton
                 android:id="@+id/button_back_camera"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 app:text="@string/camera_back" />
 
-            <com.d4rk.qrcodescanner.plus.ui.components.views.SettingsRadioButton
+            <com.abdullahs.qrscanifier.app.ui.components.views.SettingsRadioButton
                 android:id="@+id/button_front_camera"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

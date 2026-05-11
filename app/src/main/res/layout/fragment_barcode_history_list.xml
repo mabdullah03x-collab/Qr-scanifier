@@ -12,7 +12,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <com.d4rk.qrcodescanner.plus.ads.views.NativeAdBannerView
+    <com.abdullahs.qrscanifier.app.ads.views.NativeAdBannerView
         android:id="@+id/empty_history_ad_view"
         android:layout_width="0dp"
         android:layout_height="wrap_content"

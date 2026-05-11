@@ -1,8 +1,8 @@
-package com.d4rk.qrcodescanner.plus.ui.screens.barcode
+package com.abdullahs.qrscanifier.app.ui.screens.barcode
 
 import android.content.Intent
-import com.d4rk.qrcodescanner.plus.model.Barcode
-import com.d4rk.qrcodescanner.plus.model.schema.BarcodeSchema
+import com.abdullahs.qrscanifier.app.model.Barcode
+import com.abdullahs.qrscanifier.app.model.schema.BarcodeSchema
 import com.google.zxing.BarcodeFormat
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull

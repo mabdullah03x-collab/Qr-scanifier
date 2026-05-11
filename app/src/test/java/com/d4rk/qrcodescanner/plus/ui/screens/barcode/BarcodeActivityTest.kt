@@ -1,4 +1,4 @@
-package com.d4rk.qrcodescanner.plus.ui.screens.barcode
+package com.abdullahs.qrscanifier.app.ui.screens.barcode
 
 import android.content.ClipboardManager
 import android.content.Context
@@ -8,16 +8,16 @@ import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import androidx.test.core.app.ApplicationProvider
-import com.d4rk.qrcodescanner.plus.R
-import com.d4rk.qrcodescanner.plus.domain.barcode.BarcodeDetailsRepository
-import com.d4rk.qrcodescanner.plus.domain.barcode.BarcodeImageGenerator
-import com.d4rk.qrcodescanner.plus.domain.barcode.BarcodeImageSaver
-import com.d4rk.qrcodescanner.plus.domain.barcode.WifiConnector
-import com.d4rk.qrcodescanner.plus.domain.settings.Settings
-import com.d4rk.qrcodescanner.plus.model.Barcode
-import com.d4rk.qrcodescanner.plus.model.SearchEngine
-import com.d4rk.qrcodescanner.plus.model.schema.BarcodeSchema
-import com.d4rk.qrcodescanner.plus.utils.extension.toStringId
+import com.abdullahs.qrscanifier.app.R
+import com.abdullahs.qrscanifier.app.domain.barcode.BarcodeDetailsRepository
+import com.abdullahs.qrscanifier.app.domain.barcode.BarcodeImageGenerator
+import com.abdullahs.qrscanifier.app.domain.barcode.BarcodeImageSaver
+import com.abdullahs.qrscanifier.app.domain.barcode.WifiConnector
+import com.abdullahs.qrscanifier.app.domain.settings.Settings
+import com.abdullahs.qrscanifier.app.model.Barcode
+import com.abdullahs.qrscanifier.app.model.SearchEngine
+import com.abdullahs.qrscanifier.app.model.schema.BarcodeSchema
+import com.abdullahs.qrscanifier.app.utils.extension.toStringId
 import com.google.android.gms.ads.AdRequest
 import com.google.common.truth.Truth.assertThat
 import com.google.zxing.BarcodeFormat

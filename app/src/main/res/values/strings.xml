@@ -290,7 +290,7 @@
     <string name="consent_ad_user_data_description">Allow sharing app activity with advertising partners.</string>
     <string name="consent_ad_personalization_title">Ad personalization</string>
     <string name="consent_ad_personalization_description">Allow ads to be personalized using your preferences.</string>
-    <string name="privacy_policy_link" translatable="false">https://mihaicristiancondrea.github.io/profile/#privacy-policy-end-user-software</string>
+    <string name="privacy_policy_link" translatable="false"></string>
     <string name="legal">Legal</string>
     <string name="legal_notices">Legal notices</string>
     <string name="summary_preference_settings_legal_notices">View legal information about the service</string>

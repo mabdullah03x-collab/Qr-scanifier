@@ -17,8 +17,8 @@
             app:title="@string/display">
 
             <intent
-                android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.settings.DisplaySettingsActivity"
-                android:targetPackage="com.d4rk.qrcodescanner.plus" />
+                android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.settings.DisplaySettingsActivity"
+                android:targetPackage="com.abdullahs.qrscanifier.app" />
         </androidx.preference.Preference>
     </androidx.preference.PreferenceCategory>
 
@@ -32,8 +32,8 @@
             app:title="@string/scanner">
 
             <intent
-                android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.settings.ScannerSettingsActivity"
-                android:targetPackage="com.d4rk.qrcodescanner.plus" />
+                android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.settings.ScannerSettingsActivity"
+                android:targetPackage="com.abdullahs.qrscanifier.app" />
         </androidx.preference.Preference>
 
         <androidx.preference.Preference
@@ -43,8 +43,8 @@
             app:title="@string/history">
 
             <intent
-                android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.settings.HistorySettingsActivity"
-                android:targetPackage="com.d4rk.qrcodescanner.plus" />
+                android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.settings.HistorySettingsActivity"
+                android:targetPackage="com.abdullahs.qrscanifier.app" />
         </androidx.preference.Preference>
     </androidx.preference.PreferenceCategory>
 
@@ -58,8 +58,8 @@
             app:title="@string/security_and_privacy">
 
             <intent
-                android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.settings.SecurityPrivacySettingsActivity"
-                android:targetPackage="com.d4rk.qrcodescanner.plus" />
+                android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.settings.SecurityPrivacySettingsActivity"
+                android:targetPackage="com.abdullahs.qrscanifier.app" />
         </androidx.preference.Preference>
 
         <androidx.preference.Preference
@@ -69,8 +69,8 @@
             app:title="@string/advanced">
 
             <intent
-                android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.settings.AdvancedSettingsActivity"
-                android:targetPackage="com.d4rk.qrcodescanner.plus" />
+                android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.settings.AdvancedSettingsActivity"
+                android:targetPackage="com.abdullahs.qrscanifier.app" />
         </androidx.preference.Preference>
 
         <androidx.preference.Preference
@@ -80,8 +80,8 @@
             app:title="@string/about">
 
             <intent
-                android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.settings.AboutSettingsActivity"
-                android:targetPackage="com.d4rk.qrcodescanner.plus" />
+                android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.settings.AboutSettingsActivity"
+                android:targetPackage="com.abdullahs.qrscanifier.app" />
         </androidx.preference.Preference>
     </androidx.preference.PreferenceCategory>
 </androidx.preference.PreferenceScreen>

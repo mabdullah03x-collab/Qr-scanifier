@@ -1,0 +1,43 @@
+package com.abdullahs.qrscanifier.app.ui.screens.settings
+
+import androidx.preference.Preference
+import com.abdullahs.qrscanifier.app.R
+import com.abdullahs.qrscanifier.app.domain.settings.Settings
+import com.abdullahs.qrscanifier.app.ui.components.dialogs.DeleteConfirmationDialogFragment
+import org.koin.android.ext.android.inject
+
+class HistorySettingsActivity : BasePreferenceActivity() {
+    override val toolbarTitleResId: Int = R.string.history
+
+    override fun createPreferenceFragment() = HistorySettingsFragment()
+
+    class HistorySettingsFragment : BasePreferenceFragment(R.xml.preferences_history) {
+        private val settings: Settings by inject()
+
+        override fun onPreferencesCreated() {
+            bindSwitchPreference(
+                keyResId = R.string.key_save_scanned_barcodes,
+                getter = { settings.saveScannedBarcodesToHistory },
+                setter = { value -> settings.saveScannedBarcodesToHistory = value }
+            )
+            bindSwitchPreference(
+                keyResId = R.string.key_save_created_barcodes,
+                getter = { settings.saveCreatedBarcodesToHistory },
+                setter = { value -> settings.saveCreatedBarcodesToHistory = value }
+            )
+            bindSwitchPreference(
+                keyResId = R.string.key_do_not_save_duplicates,
+                getter = { settings.doNotSaveDuplicates },
+                setter = { value -> settings.doNotSaveDuplicates = value }
+            )
+
+            val clearHistory = findPreference<Preference>(getString(R.string.key_clean_history))
+            clearHistory?.setOnPreferenceClickListener {
+                DeleteConfirmationDialogFragment.newInstance(R.string.summary_delete_history)
+                    .show(childFragmentManager, DeleteConfirmationDialogFragment::class.java.name)
+                true
+            }
+        }
+
+    }
+}

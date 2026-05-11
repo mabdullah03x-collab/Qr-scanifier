@@ -50,16 +50,16 @@
             app:summary="@string/summary_preference_settings_camera"
             app:title="@string/camera">
             <intent
-                android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.settings.camera.ChooseCameraActivity"
-                android:targetPackage="com.d4rk.qrcodescanner.plus" />
+                android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.settings.camera.ChooseCameraActivity"
+                android:targetPackage="com.abdullahs.qrscanifier.app" />
         </androidx.preference.Preference>
 
         <androidx.preference.Preference
             app:summary="@string/summary_preference_settings_supported_formats"
             app:title="@string/supported_formats">
             <intent
-                android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.settings.formats.SupportedFormatsActivity"
-                android:targetPackage="com.d4rk.qrcodescanner.plus" />
+                android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.settings.formats.SupportedFormatsActivity"
+                android:targetPackage="com.abdullahs.qrscanifier.app" />
         </androidx.preference.Preference>
     </androidx.preference.PreferenceCategory>
 </androidx.preference.PreferenceScreen>

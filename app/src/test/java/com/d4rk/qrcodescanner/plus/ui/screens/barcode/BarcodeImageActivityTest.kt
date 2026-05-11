@@ -1,4 +1,4 @@
-package com.d4rk.qrcodescanner.plus.ui.screens.barcode
+package com.abdullahs.qrscanifier.app.ui.screens.barcode
 
 import android.app.Application
 import android.content.Intent
@@ -12,13 +12,13 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.view.isVisible
 import androidx.test.core.app.ApplicationProvider
-import com.d4rk.qrcodescanner.plus.R
-import com.d4rk.qrcodescanner.plus.domain.barcode.BarcodeImageGenerator
-import com.d4rk.qrcodescanner.plus.domain.settings.Settings
-import com.d4rk.qrcodescanner.plus.model.Barcode
-import com.d4rk.qrcodescanner.plus.model.schema.BarcodeSchema
-import com.d4rk.qrcodescanner.plus.utils.extension.toStringId
-import com.d4rk.qrcodescanner.plus.utils.helpers.EdgeToEdgeHelper
+import com.abdullahs.qrscanifier.app.R
+import com.abdullahs.qrscanifier.app.domain.barcode.BarcodeImageGenerator
+import com.abdullahs.qrscanifier.app.domain.settings.Settings
+import com.abdullahs.qrscanifier.app.model.Barcode
+import com.abdullahs.qrscanifier.app.model.schema.BarcodeSchema
+import com.abdullahs.qrscanifier.app.utils.extension.toStringId
+import com.abdullahs.qrscanifier.app.utils.helpers.EdgeToEdgeHelper
 import com.google.common.truth.Truth.assertThat
 import com.google.zxing.BarcodeFormat
 import io.mockk.every

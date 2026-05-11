@@ -187,7 +187,7 @@
                             android:textAppearance="@style/TextAppearance.Material3.LabelSmall"
                             android:textColor="?attr/colorOnSurfaceVariant" />
 
-                        <com.d4rk.qrcodescanner.plus.ui.components.views.UsagePreferenceToggleView
+                        <com.abdullahs.qrscanifier.app.ui.components.views.UsagePreferenceToggleView
                             android:id="@+id/row_analytics_consent"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -212,7 +212,7 @@
                             android:textAppearance="@style/TextAppearance.Material3.LabelSmall"
                             android:textColor="?attr/colorOnSurfaceVariant" />
 
-                        <com.d4rk.qrcodescanner.plus.ui.components.views.UsagePreferenceToggleView
+                        <com.abdullahs.qrscanifier.app.ui.components.views.UsagePreferenceToggleView
                             android:id="@+id/row_ad_storage"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -222,7 +222,7 @@
                             app:preferenceSummary="@string/consent_ad_storage_description"
                             app:preferenceTitle="@string/consent_ad_storage_title" />
 
-                        <com.d4rk.qrcodescanner.plus.ui.components.views.UsagePreferenceToggleView
+                        <com.abdullahs.qrscanifier.app.ui.components.views.UsagePreferenceToggleView
                             android:id="@+id/row_ad_user_data"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -232,7 +232,7 @@
                             app:preferenceSummary="@string/consent_ad_user_data_description"
                             app:preferenceTitle="@string/consent_ad_user_data_title" />
 
-                        <com.d4rk.qrcodescanner.plus.ui.components.views.UsagePreferenceToggleView
+                        <com.abdullahs.qrscanifier.app.ui.components.views.UsagePreferenceToggleView
                             android:id="@+id/row_ad_personalization"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"

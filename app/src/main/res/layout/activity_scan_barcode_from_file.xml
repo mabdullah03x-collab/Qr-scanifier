@@ -28,7 +28,7 @@
             tools:src="@drawable/ic_launcher_foreground" />
     </com.google.android.material.card.MaterialCardView>
 
-    <com.d4rk.qrcodescanner.plus.ads.views.NativeAdBannerView
+    <com.abdullahs.qrscanifier.app.ads.views.NativeAdBannerView
         android:id="@+id/native_ad_view"
         android:layout_width="0dp"
         android:layout_height="wrap_content"

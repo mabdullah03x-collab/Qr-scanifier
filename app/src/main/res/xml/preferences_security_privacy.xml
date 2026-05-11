@@ -8,7 +8,7 @@
             app:title="@string/privacy_policy">
             <intent
                 android:action="android.intent.action.VIEW"
-                android:data="https://mihaicristiancondrea.github.io/profile/#privacy-policy-end-user-software" />
+                android:data="https://instagram.com/muhammad_abdullah._.x" />
         </androidx.preference.Preference>
 
         <androidx.preference.Preference
@@ -16,7 +16,7 @@
             app:title="@string/terms_of_service">
             <intent
                 android:action="android.intent.action.VIEW"
-                android:data="https://mihaicristiancondrea.github.io/profile/#terms-of-service-end-user-software" />
+                android:data=" " />
         </androidx.preference.Preference>
 
         <androidx.preference.Preference
@@ -24,23 +24,23 @@
             app:title="@string/code_of_conduct">
             <intent
                 android:action="android.intent.action.VIEW"
-                android:data="https://mihaicristiancondrea.github.io/profile/#code-of-conduct" />
+                android:data=" " />
         </androidx.preference.Preference>
 
         <androidx.preference.Preference
             app:summary="@string/summary_preference_settings_permissions"
             app:title="@string/permissions">
             <intent
-                android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.settings.permissions.PermissionsActivity"
-                android:targetPackage="com.d4rk.qrcodescanner.plus" />
+                android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.settings.permissions.PermissionsActivity"
+                android:targetPackage="com.abdullahs.qrscanifier.app" />
         </androidx.preference.Preference>
 
         <androidx.preference.Preference
             app:summary="@string/summary_preference_settings_usage_and_diagnostics"
             app:title="@string/usage_and_diagnostics">
             <intent
-                android:targetClass="com.d4rk.qrcodescanner.plus.ui.screens.settings.usage.UsageAndDiagnosticsActivity"
-                android:targetPackage="com.d4rk.qrcodescanner.plus" />
+                android:targetClass="com.abdullahs.qrscanifier.app.ui.screens.settings.usage.UsageAndDiagnosticsActivity"
+                android:targetPackage="com.abdullahs.qrscanifier.app" />
         </androidx.preference.Preference>
     </androidx.preference.PreferenceCategory>
 
@@ -51,7 +51,7 @@
             app:title="@string/legal_notices">
             <intent
                 android:action="android.intent.action.VIEW"
-                android:data="https://https://mihaicristiancondrea.github.io/profile/#legal-notices" />
+                android:data=" " />
         </androidx.preference.Preference>
 
         <androidx.preference.Preference
